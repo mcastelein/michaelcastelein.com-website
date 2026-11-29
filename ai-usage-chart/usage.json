@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:34:24+00:00",
+  "generated_at": "2026-11-29T04:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 15.0,
-      "resets_at": "2026-12-04T23:59:59.938744+00:00"
+      "resets_at": "2026-12-04T23:59:59.612937+00:00"
     },
     {
       "tool": "Claude",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 9.0,
+      "used_pct": 15.0,
       "resets_at": "2026-12-05T23:36:39+00:00",
-      "as_of": "2026-11-28T23:45:58+00:00",
+      "as_of": "2026-11-29T02:39:56+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,28 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 59.0,
+      "used_pct": 97.0,
       "resets_at": "2026-11-29T04:36:39+00:00",
-      "as_of": "2026-11-28T23:45:58+00:00",
+      "as_of": "2026-11-29T02:39:56+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 98.0,
-      "resets_at": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-11-29T04:34:08+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "ElevenLabs",
@@ -105,7 +95,7 @@
     "library": "michael",
     "by_tool": {
       "codex_image": 637,
-      "codex_movie": 288,
+      "codex_movie": 298,
       "muse_image": 268,
       "muse_movie": 105
     },
@@ -154,8 +144,13 @@
         "day": "2026-11-28",
         "tool": "codex",
         "n": 39
+      },
+      {
+        "day": "2026-11-29",
+        "tool": "codex",
+        "n": 10
       }
     ],
-    "library_indexed": 2452
+    "library_indexed": 2462
   }
 }
