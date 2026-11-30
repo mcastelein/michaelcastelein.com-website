@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:34:24+00:00",
+  "generated_at": "2026-11-30T10:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 17.0,
-      "resets_at": "2026-12-05T00:00:00.141392+00:00"
+      "resets_at": "2026-12-04T23:59:59.721530+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 10.0,
-      "resets_at": "2026-11-30T08:00:00.141369+00:00"
+      "used_pct": 0.0,
+      "resets_at": "2026-11-30T15:29:59.721501+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -43,11 +43,21 @@
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse",
-      "plan": "",
+      "id": "muse-week",
+      "plan": "Everyday Usage",
       "source": "live",
-      "window": "?",
-      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
+      "window": "week",
+      "used_pct": 65.0,
+      "resets_at": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 81.0,
+      "resets_at": "2026-11-30T13:34:08+00:00"
     },
     {
       "tool": "ElevenLabs",
@@ -55,9 +65,9 @@
       "window": "month",
       "source": "live",
       "plan": "Starter",
-      "used_pct": 8.8,
-      "detail": "7,895 of 90,000 characters",
-      "resets_at": "2026-11-30T08:39:28+00:00"
+      "used_pct": 0.0,
+      "detail": "0 of 90,000 characters",
+      "resets_at": "2026-12-30T08:39:28+00:00"
     },
     {
       "id": "higgsfield",
@@ -96,8 +106,8 @@
     "by_tool": {
       "codex_image": 748,
       "codex_movie": 411,
-      "muse_image": 280,
-      "muse_movie": 115
+      "muse_image": 286,
+      "muse_movie": 123
     },
     "days": [
       {
@@ -148,9 +158,9 @@
       {
         "day": "2026-11-30",
         "tool": "muse",
-        "n": 22
+        "n": 36
       }
     ],
-    "library_indexed": 2754
+    "library_indexed": 2768
   }
 }
