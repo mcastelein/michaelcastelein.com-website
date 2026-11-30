@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:34:24+00:00",
+  "generated_at": "2026-11-30T07:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 17.0,
-      "resets_at": "2026-12-05T00:00:00.259182+00:00"
+      "resets_at": "2026-12-05T00:00:00.141392+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 8.0,
-      "resets_at": "2026-11-30T08:00:00.259166+00:00"
+      "used_pct": 10.0,
+      "resets_at": "2026-11-30T08:00:00.141369+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 72.0,
+      "used_pct": 91.0,
       "resets_at": "2026-12-05T23:36:39+00:00",
-      "as_of": "2026-11-29T23:49:52+00:00",
+      "as_of": "2026-11-30T05:41:28+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,28 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 57.0,
-      "resets_at": "2026-11-30T04:36:36+00:00",
-      "as_of": "2026-11-29T23:49:52+00:00",
+      "used_pct": 93.0,
+      "resets_at": "2026-11-30T10:36:52+00:00",
+      "as_of": "2026-11-30T05:41:28+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse-week",
-      "plan": "Everyday Usage",
+      "id": "muse",
+      "plan": "",
       "source": "live",
-      "window": "week",
-      "used_pct": 38.0,
-      "resets_at": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 115.0,
-      "resets_at": "2026-11-30T07:34:08+00:00"
+      "window": "?",
+      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
     },
     {
       "tool": "ElevenLabs",
@@ -104,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 742,
-      "codex_movie": 403,
+      "codex_image": 748,
+      "codex_movie": 411,
       "muse_image": 280,
       "muse_movie": 115
     },
@@ -153,7 +143,7 @@
       {
         "day": "2026-11-30",
         "tool": "codex",
-        "n": 10
+        "n": 24
       },
       {
         "day": "2026-11-30",
@@ -161,6 +151,6 @@
         "n": 22
       }
     ],
-    "library_indexed": 2735
+    "library_indexed": 2754
   }
 }
