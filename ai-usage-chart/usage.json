@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:34:24+00:00",
+  "generated_at": "2026-12-02T13:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 30.0,
-      "resets_at": "2026-12-04T23:59:59.616005+00:00"
+      "used_pct": 31.0,
+      "resets_at": "2026-12-04T23:59:59.697982+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-02T15:29:59.615982+00:00"
+      "used_pct": 8.0,
+      "resets_at": "2026-12-02T15:29:59.697956+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 94.0,
-      "resets_at": "2026-12-05T23:36:39+00:00",
-      "as_of": "2026-12-01T12:30:32+00:00",
+      "used_pct": 0.0,
+      "resets_at": "2026-12-09T12:30:30+00:00",
+      "as_of": "2026-12-02T12:31:20+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-02T13:30:43+00:00",
-      "as_of": "2026-12-01T12:30:32+00:00",
+      "used_pct": 1.0,
+      "resets_at": "2026-12-02T17:30:30+00:00",
+      "as_of": "2026-12-02T12:31:20+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse-week",
+      "id": "muse",
       "plan": "",
       "source": "live",
-      "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "window": "?",
+      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
     },
     {
       "tool": "ElevenLabs",
