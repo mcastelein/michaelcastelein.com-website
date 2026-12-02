@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:34:24+00:00",
+  "generated_at": "2026-12-02T17:05:29+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,17 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 31.0,
-      "resets_at": "2026-12-04T23:59:59.697982+00:00"
-    },
-    {
-      "tool": "Claude",
-      "plan": "Max",
-      "source": "live",
-      "id": "claude-5h",
-      "window": "5 hours",
-      "used_pct": 8.0,
-      "resets_at": "2026-12-02T15:29:59.697956+00:00"
+      "error": "read failed (URLError)"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +15,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 0.0,
+      "used_pct": 7.0,
       "resets_at": "2026-12-09T12:30:30+00:00",
-      "as_of": "2026-12-02T12:31:20+00:00",
+      "as_of": "2026-12-02T14:48:50+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +26,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 1.0,
+      "used_pct": 46.0,
       "resets_at": "2026-12-02T17:30:30+00:00",
-      "as_of": "2026-12-02T12:31:20+00:00",
+      "as_of": "2026-12-02T14:48:50+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -47,17 +37,14 @@
       "plan": "",
       "source": "live",
       "window": "?",
-      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
+      "error": "muse usage: usage refresh failed (transient)"
     },
     {
       "tool": "ElevenLabs",
       "id": "elevenlabs",
       "window": "month",
       "source": "live",
-      "plan": "Starter",
-      "used_pct": 0.0,
-      "detail": "0 of 90,000 characters",
-      "resets_at": "2026-12-30T08:39:28+00:00"
+      "error": "read failed (URLError)"
     },
     {
       "id": "higgsfield",
@@ -95,7 +82,7 @@
     "library": "michael",
     "by_tool": {
       "codex_image": 748,
-      "codex_movie": 411,
+      "codex_movie": 424,
       "muse_image": 286,
       "muse_movie": 132
     },
@@ -149,8 +136,13 @@
         "day": "2026-11-30",
         "tool": "muse",
         "n": 45
+      },
+      {
+        "day": "2026-12-02",
+        "tool": "codex",
+        "n": 13
       }
     ],
-    "library_indexed": 2792
+    "library_indexed": 2805
   }
 }
