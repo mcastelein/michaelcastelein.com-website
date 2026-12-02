@@ -54,6 +54,21 @@ h2{font-size:18px;margin:40px 0 12px}
 .key{font-size:13px;color:var(--muted);margin-top:10px}
 .key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;vertical-align:-1px}
 ul.ideas{padding-left:20px;margin:0} ul.ideas li{margin:0 0 8px}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.cal-head b{font-size:17px}
+.cal-head button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:4px 12px;font:inherit;cursor:pointer}
+.cal-head button:disabled{opacity:.35;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{font-size:12px;color:var(--muted);text-align:center;padding-bottom:2px}
+.cell{min-height:78px;border:1px solid var(--line);border-radius:8px;padding:4px 6px;font-size:12px;min-width:0;overflow:hidden}
+.cell.out{visibility:hidden}
+.cell.today{outline:2px solid var(--burn);outline-offset:-1px}
+.cell .dn{color:var(--muted);font-size:11px}
+.cell .ev{display:flex;align-items:center;gap:4px;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.35}
+.cell .ev i{width:8px;height:8px;border-radius:2px;flex:none}
+.cell .rs{font-size:10px;color:var(--burn);font-weight:600}
+.cal-sum{font-size:13px;color:var(--muted);margin-top:10px}
+@media (max-width:520px){ .cell{min-height:58px;padding:3px} .cell .ev span{display:none} }
 @media (max-width:520px){ .row{grid-template-columns:70px 1fr} .row .when{grid-column:2;text-align:left} }
 </style>
 </head>
@@ -62,6 +77,9 @@ ul.ideas{padding-left:20px;margin:0} ul.ideas li{margin:0 0 8px}
   <h1>AI usage chart</h1>
   <p class="sub" id="stamp">Loading.</p>
   <div id="list"></div>
+
+  <h2>What the burners did</h2>
+  <div class="card" id="calbox"><div class="note">Loading.</div></div>
 
   <h2>Video search backlog indexing</h2>
   <div class="card" id="idx"><div class="note">Loading.</div></div>
@@ -116,10 +134,55 @@ function score(main){ // higher = more usage about to be wasted
   return left * Math.min(1, 48 / h);
 }
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+let CAL = null, calMonth = null;
+function drawCal(){
+  const box = document.getElementById("calbox"), {per, first, last, resets} = CAL;
+  const y = calMonth.getFullYear(), m = calMonth.getMonth();
+  const name = calMonth.toLocaleString("en-US", {month: "long", year: "numeric"});
+  const start = (new Date(y, m, 1).getDay() + 6) % 7, dim = new Date(y, m + 1, 0).getDate();
+  const pad = n => String(n).padStart(2, "0"), today = new Date();
+  const tkey = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+  let cells = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d => `<div class="dow">${d}</div>`).join("");
+  for (let i = 0; i < start; i++) cells += `<div class="cell out"></div>`;
+  let tc = 0, tm = 0, tr = 0;
+  for (let d = 1; d <= dim; d++) {
+    const k = `${y}-${pad(m + 1)}-${pad(d)}`, e = per[k] || {};
+    const c = e.codex || 0, mu = e.muse || 0, r = e.pr || 0; tc += c; tm += mu; tr += r;
+    const ev = (n, col, l) => n ? `<div class="ev"><i style="background:${col}"></i>${n}<span> ${l}</span></div>` : "";
+    const rs = (resets[k] || []).map(t => `<div class="rs">${esc(t)} resets</div>`).join("");
+    cells += `<div class="cell${k === tkey ? " today" : ""}" title="${k}: ${c} Codex, ${mu} Muse, ${r} PR reviews">
+      <div class="dn">${d}</div>${ev(c, "var(--accent)", "Codex")}${ev(mu, "var(--burn)", "Muse")}${ev(r, "var(--ok)", "PR rev")}${rs}</div>`;
+  }
+  const ym = y * 12 + m, fy = first.getFullYear() * 12 + first.getMonth(), ly = last.getFullYear() * 12 + last.getMonth();
+  box.innerHTML = `<div class="cal-head"><button id="calprev" ${ym <= fy ? "disabled" : ""}>&larr;</button><b>${name}</b>
+    <button id="calnext" ${ym >= ly ? "disabled" : ""}>&rarr;</button></div><div class="cal">${cells}</div>
+    <div class="cal-sum">This month: ${tc.toLocaleString()} items indexed by Codex, ${tm.toLocaleString()} by Muse, ${tr} PR reviews by Claude.</div>
+    <div class="key"><i style="background:var(--accent)"></i>Codex indexing<i style="background:var(--burn)"></i>Muse indexing<i style="background:var(--ok)"></i>Claude PR reviews</div>`;
+  document.getElementById("calprev").onclick = () => { calMonth = new Date(y, m - 1, 1); drawCal(); };
+  document.getElementById("calnext").onclick = () => { calMonth = new Date(y, m + 1, 1); drawCal(); };
+}
+function buildCal(d){
+  const per = {}, add = (k, t, n) => ((per[k] ||= {})[t] = (per[k][t] || 0) + n);
+  for (const r of (d.indexing && d.indexing.days) || []) add(r.day, r.tool, r.n);
+  for (const r of d.pr_reviews || []) add(r.day, "pr", r.n);
+  const resets = {};
+  for (const t of d.tools) if (t.resets_at && t.window === "week") {
+    const x = new Date(t.resets_at), k = x.toLocaleDateString("en-CA");
+    (resets[k] ||= []).push(t.tool.split(" ")[0]);
+  }
+  const keys = Object.keys(per).sort(), now = new Date();
+  const first = keys.length ? new Date(keys[0] + "T12:00") : now;
+  const last = new Date(Math.max(now, ...Object.keys(resets).map(k => new Date(k + "T12:00"))));
+  CAL = {per, first, last, resets};
+  calMonth = new Date(now.getFullYear(), now.getMonth(), 1);
+  drawCal();
+}
 fetch("usage.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   const when = new Date(d.generated_at);
   document.getElementById("stamp").textContent =
     "Updated " + when.toLocaleString() + ". Sorted by how much usage is about to go to waste.";
+  try { buildCal(d); } catch (e) { document.getElementById("calbox").innerHTML = `<div class="note">Calendar could not load.</div>`; }
   const groups = {};
   for (const t of d.tools) (groups[t.tool] ||= []).push(t);
   const cards = Object.entries(groups).map(([tool, rows]) => {
