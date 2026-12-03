@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:18:51+00:00",
+  "generated_at": "2026-12-03T16:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,17 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "error": "read failed (URLError)"
+      "used_pct": 36.0,
+      "resets_at": "2026-12-04T23:59:59.636722+00:00"
+    },
+    {
+      "tool": "Claude",
+      "plan": "Max",
+      "source": "live",
+      "id": "claude-5h",
+      "window": "5 hours",
+      "used_pct": 2.0,
+      "resets_at": "2026-12-03T20:29:59.636699+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -33,18 +43,21 @@
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse",
+      "id": "muse-week",
       "plan": "",
       "source": "live",
-      "window": "?",
-      "error": "muse usage: usage refresh failed (transient)"
+      "window": "week",
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "ElevenLabs",
       "id": "elevenlabs",
       "window": "month",
       "source": "live",
-      "error": "read failed (URLError)"
+      "plan": "Starter",
+      "used_pct": 0.0,
+      "detail": "0 of 90,000 characters",
+      "resets_at": "2026-12-30T08:39:28+00:00"
     },
     {
       "id": "higgsfield",
