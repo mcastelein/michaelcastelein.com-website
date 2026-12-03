@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:34:25+00:00",
+  "generated_at": "2026-12-03T22:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 37.0,
-      "resets_at": "2026-12-05T00:00:00.337755+00:00"
+      "resets_at": "2026-12-05T00:00:00.051324+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 10.0,
-      "resets_at": "2026-12-03T20:30:00.337728+00:00"
+      "used_pct": 0.0,
+      "resets_at": null
     },
     {
       "tool": "Codex + ChatGPT",
@@ -44,20 +44,10 @@
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 97.0,
-      "resets_at": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-03T22:34:13+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "ElevenLabs",
@@ -105,7 +95,7 @@
     "library": "michael",
     "by_tool": {
       "codex_image": 820,
-      "codex_movie": 469,
+      "codex_movie": 470,
       "muse_image": 286,
       "muse_movie": 132
     },
@@ -203,10 +193,10 @@
       {
         "day": "2026-12-03",
         "tool": "codex",
-        "n": 39
+        "n": 40
       }
     ],
-    "library_indexed": 2922
+    "library_indexed": 2923
   },
   "pr_reviews": [
     {
