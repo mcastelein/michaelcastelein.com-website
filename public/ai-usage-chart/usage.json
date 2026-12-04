@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:34:25+00:00",
+  "generated_at": "2026-12-04T14:16:21+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 38.0,
-      "resets_at": "2026-12-04T23:59:59.625054+00:00"
+      "used_pct": 39.0,
+      "resets_at": "2026-12-05T00:00:00.122402+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-04T07:49:59.625026+00:00"
+      "used_pct": 5.0,
+      "resets_at": "2026-12-04T15:30:00.122373+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 11.0,
+      "used_pct": 26.0,
       "resets_at": "2026-12-10T17:36:49+00:00",
-      "as_of": "2026-12-03T17:46:39+00:00",
+      "as_of": "2026-12-04T14:10:33+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-04T08:36:49+00:00",
-      "as_of": "2026-12-03T17:46:39+00:00",
+      "used_pct": 1.0,
+      "resets_at": "2026-12-04T19:10:19+00:00",
+      "as_of": "2026-12-04T14:10:33+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -94,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 820,
-      "codex_movie": 470,
+      "codex_image": 832,
+      "codex_movie": 495,
       "muse_image": 286,
       "muse_movie": 132
     },
@@ -194,9 +194,14 @@
         "day": "2026-12-03",
         "tool": "codex",
         "n": 40
+      },
+      {
+        "day": "2026-12-04",
+        "tool": "codex",
+        "n": 37
       }
     ],
-    "library_indexed": 2923
+    "library_indexed": 2960
   },
   "pr_reviews": [
     {
