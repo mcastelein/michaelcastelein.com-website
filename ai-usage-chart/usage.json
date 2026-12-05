@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:34:24+00:00",
+  "generated_at": "2026-12-05T01:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 44.0,
-      "resets_at": "2026-12-05T00:00:00.070464+00:00"
+      "used_pct": 0.0,
+      "resets_at": "2026-12-12T00:00:00+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 6.0,
-      "resets_at": "2026-12-05T02:30:00.070443+00:00"
+      "used_pct": 9.0,
+      "resets_at": "2026-12-05T02:29:59.826159+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 51.0,
+      "used_pct": 56.0,
       "resets_at": "2026-12-10T17:36:49+00:00",
-      "as_of": "2026-12-04T20:47:39+00:00",
+      "as_of": "2026-12-04T23:42:11+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 59.0,
+      "used_pct": 92.0,
       "resets_at": "2026-12-05T01:36:53+00:00",
-      "as_of": "2026-12-04T20:47:39+00:00",
+      "as_of": "2026-12-04T23:42:11+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -94,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 887,
-      "codex_movie": 537,
+      "codex_image": 893,
+      "codex_movie": 548,
       "muse_image": 286,
       "muse_movie": 132
     },
@@ -198,10 +198,10 @@
       {
         "day": "2026-12-04",
         "tool": "codex",
-        "n": 134
+        "n": 151
       }
     ],
-    "library_indexed": 3085
+    "library_indexed": 3102
   },
   "pr_reviews": [
     {
@@ -218,7 +218,7 @@
     },
     {
       "day": "2026-12-04",
-      "n": 25
+      "n": 30
     }
   ]
 }
