@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:34:25+00:00",
+  "generated_at": "2026-12-08T22:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 19.0,
-      "resets_at": "2026-12-12T00:00:00.322444+00:00"
+      "used_pct": 21.0,
+      "resets_at": "2026-12-11T23:59:59.975890+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 29.0,
-      "resets_at": "2026-12-08T20:30:00.322425+00:00"
+      "used_pct": 10.0,
+      "resets_at": "2026-12-09T01:29:59.975869+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -37,7 +37,7 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-08T19:35:13+00:00",
+      "resets_at": "2026-12-09T00:35:13+00:00",
       "as_of": "2026-12-08T14:35:00+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
@@ -47,7 +47,7 @@
       "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "used_pct": 83.0,
+      "used_pct": 84.0,
       "resets_at": "2026-12-14T00:00:00+00:00"
     },
     {
@@ -56,8 +56,8 @@
       "plan": "Everyday Usage",
       "source": "live",
       "window": "5 hours",
-      "used_pct": 67.0,
-      "resets_at": "2026-12-08T19:41:22+00:00"
+      "used_pct": 3.0,
+      "resets_at": "2026-12-09T01:34:09+00:00"
     },
     {
       "tool": "ElevenLabs",
