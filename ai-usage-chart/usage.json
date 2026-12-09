@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:34:24+00:00",
+  "generated_at": "2026-12-09T16:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 25.0,
-      "resets_at": "2026-12-11T23:59:59.677859+00:00"
+      "used_pct": 32.0,
+      "resets_at": "2026-12-12T00:00:00.331521+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 9.0,
-      "resets_at": "2026-12-09T07:19:59.677839+00:00"
+      "used_pct": 23.0,
+      "resets_at": "2026-12-09T19:40:00.331495+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 83.0,
+      "used_pct": 84.0,
       "resets_at": "2026-12-10T17:36:49+00:00",
-      "as_of": "2026-12-08T14:35:00+00:00",
+      "as_of": "2026-12-09T14:45:56+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -37,27 +37,17 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-09T05:35:13+00:00",
-      "as_of": "2026-12-08T14:35:00+00:00",
+      "resets_at": "2026-12-09T19:46:13+00:00",
+      "as_of": "2026-12-09T14:45:56+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 86.0,
-      "resets_at": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-09T07:34:10+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "ElevenLabs",
