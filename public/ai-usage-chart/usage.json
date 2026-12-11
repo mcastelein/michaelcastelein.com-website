@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:41:50+00:00",
+  "generated_at": "2026-12-11T22:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 58.0,
-      "resets_at": "2026-12-11T23:59:59.963362+00:00"
+      "used_pct": 66.0,
+      "resets_at": "2026-12-11T23:59:59.774560+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 55.0,
-      "resets_at": "2026-12-11T20:29:59.963337+00:00"
+      "used_pct": 24.0,
+      "resets_at": "2026-12-12T01:29:59.774540+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -43,11 +43,11 @@
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse",
+      "id": "muse-week",
       "plan": "",
       "source": "live",
-      "window": "?",
-      "error": "muse usage failed (TimeoutExpired)"
+      "window": "week",
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "ElevenLabs",
@@ -237,7 +237,7 @@
     },
     {
       "day": "2026-12-11",
-      "n": 15
+      "n": 25
     }
   ]
 }
