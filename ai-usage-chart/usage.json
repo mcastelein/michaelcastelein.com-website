@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:34:24+00:00",
+  "generated_at": "2026-12-11T13:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 48.0,
-      "resets_at": "2026-12-11T23:59:59.973693+00:00"
+      "used_pct": 49.0,
+      "resets_at": "2026-12-11T23:59:59.530694+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-11T15:29:59.973671+00:00"
+      "used_pct": 5.0,
+      "resets_at": "2026-12-11T15:29:59.530664+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -26,8 +26,8 @@
       "id": "codex-week",
       "window": "week",
       "used_pct": 0.0,
-      "resets_at": "2026-12-17T17:36:49+00:00",
-      "as_of": "2026-12-10T12:28:03+00:00",
+      "resets_at": "2026-12-18T12:34:53+00:00",
+      "as_of": "2026-12-11T12:34:44+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -37,17 +37,27 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-11T13:28:12+00:00",
-      "as_of": "2026-12-10T12:28:03+00:00",
+      "resets_at": "2026-12-11T17:34:53+00:00",
+      "as_of": "2026-12-11T12:34:44+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "",
+      "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "used_pct": 94.0,
+      "resets_at": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 3.0,
+      "resets_at": "2026-12-11T16:34:08+00:00"
     },
     {
       "tool": "ElevenLabs",
