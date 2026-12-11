@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:24+00:00",
+  "generated_at": "2026-12-11T19:41:50+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 51.0,
-      "resets_at": "2026-12-12T00:00:00.194937+00:00"
+      "used_pct": 58.0,
+      "resets_at": "2026-12-11T23:59:59.963362+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 11.0,
-      "resets_at": "2026-12-11T20:30:00.194917+00:00"
+      "used_pct": 55.0,
+      "resets_at": "2026-12-11T20:29:59.963337+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 0.0,
+      "used_pct": 5.0,
       "resets_at": "2026-12-18T12:34:53+00:00",
-      "as_of": "2026-12-11T12:34:44+00:00",
+      "as_of": "2026-12-11T19:30:49+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-11T17:34:53+00:00",
-      "as_of": "2026-12-11T12:34:44+00:00",
+      "used_pct": 35.0,
+      "resets_at": "2026-12-11T23:15:20+00:00",
+      "as_of": "2026-12-11T19:30:49+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse-week",
+      "id": "muse",
       "plan": "",
       "source": "live",
-      "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "window": "?",
+      "error": "muse usage failed (TimeoutExpired)"
     },
     {
       "tool": "ElevenLabs",
@@ -237,7 +237,7 @@
     },
     {
       "day": "2026-12-11",
-      "n": 10
+      "n": 15
     }
   ]
 }
