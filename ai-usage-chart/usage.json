@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:34:24+00:00",
+  "generated_at": "2026-12-12T04:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-19T00:00:00.459866+00:00"
+      "used_pct": 1.0,
+      "resets_at": "2026-12-19T00:00:00.474574+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": null
+      "used_pct": 4.0,
+      "resets_at": "2026-12-12T09:00:00.474557+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 5.0,
+      "used_pct": 16.0,
       "resets_at": "2026-12-18T12:34:53+00:00",
-      "as_of": "2026-12-11T19:30:49+00:00",
+      "as_of": "2026-12-12T02:45:06+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,28 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-12T04:15:20+00:00",
-      "as_of": "2026-12-11T19:30:49+00:00",
+      "used_pct": 62.0,
+      "resets_at": "2026-12-12T07:36:17+00:00",
+      "as_of": "2026-12-12T02:45:06+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 97.0,
-      "resets_at": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-12T04:34:06+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "ElevenLabs",
@@ -104,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 921,
-      "codex_movie": 601,
+      "codex_image": 940,
+      "codex_movie": 621,
       "muse_image": 304,
       "muse_movie": 164
     },
@@ -224,9 +214,14 @@
         "day": "2026-12-08",
         "tool": "muse",
         "n": 14
+      },
+      {
+        "day": "2026-12-12",
+        "tool": "codex",
+        "n": 39
       }
     ],
-    "library_indexed": 3294
+    "library_indexed": 3333
   },
   "pr_reviews": [
     {
