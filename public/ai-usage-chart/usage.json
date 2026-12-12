@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:34:24+00:00",
+  "generated_at": "2026-12-12T13:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 2.0,
-      "resets_at": "2026-12-18T23:59:59.854244+00:00"
+      "resets_at": "2026-12-18T23:59:59.537654+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-12T15:29:59.854213+00:00"
+      "used_pct": 2.0,
+      "resets_at": "2026-12-12T15:29:59.537628+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 13.0,
+      "used_pct": 19.0,
       "resets_at": "2026-12-19T05:36:30+00:00",
-      "as_of": "2026-12-12T05:52:54+00:00",
+      "as_of": "2026-12-12T11:40:59+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,28 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 82.0,
-      "resets_at": "2026-12-12T10:36:30+00:00",
-      "as_of": "2026-12-12T05:52:54+00:00",
+      "used_pct": 20.0,
+      "resets_at": "2026-12-12T16:36:44+00:00",
+      "as_of": "2026-12-12T11:40:59+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "",
+      "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "used_pct": 99.0,
+      "resets_at": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 3.0,
+      "resets_at": "2026-12-12T16:34:08+00:00"
     },
     {
       "tool": "ElevenLabs",
@@ -94,8 +104,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 948,
-      "codex_movie": 652,
+      "codex_image": 974,
+      "codex_movie": 665,
       "muse_image": 304,
       "muse_movie": 164
     },
@@ -218,10 +228,10 @@
       {
         "day": "2026-12-12",
         "tool": "codex",
-        "n": 78
+        "n": 117
       }
     ],
-    "library_indexed": 3381
+    "library_indexed": 3420
   },
   "pr_reviews": [
     {
