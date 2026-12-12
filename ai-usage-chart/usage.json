@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:34:24+00:00",
+  "generated_at": "2026-12-12T19:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 2.0,
-      "resets_at": "2026-12-19T00:00:00.222571+00:00"
+      "used_pct": 7.0,
+      "resets_at": "2026-12-19T00:00:00.004319+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": null
+      "used_pct": 31.0,
+      "resets_at": "2026-12-12T21:30:00.004299+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 28.0,
+      "used_pct": 34.0,
       "resets_at": "2026-12-19T05:36:30+00:00",
-      "as_of": "2026-12-12T14:41:21+00:00",
+      "as_of": "2026-12-12T17:41:37+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 82.0,
-      "resets_at": "2026-12-12T16:36:44+00:00",
-      "as_of": "2026-12-12T14:41:21+00:00",
+      "used_pct": 24.0,
+      "resets_at": "2026-12-12T22:37:07+00:00",
+      "as_of": "2026-12-12T17:41:37+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse-week",
+      "id": "muse",
       "plan": "",
       "source": "live",
-      "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "window": "?",
+      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
     },
     {
       "tool": "ElevenLabs",
@@ -94,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1006,
-      "codex_movie": 672,
+      "codex_image": 1032,
+      "codex_movie": 685,
       "muse_image": 304,
       "muse_movie": 164
     },
@@ -218,10 +218,10 @@
       {
         "day": "2026-12-12",
         "tool": "codex",
-        "n": 156
+        "n": 195
       }
     ],
-    "library_indexed": 3459
+    "library_indexed": 3498
   },
   "pr_reviews": [
     {
