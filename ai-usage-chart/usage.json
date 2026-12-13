@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:34:24+00:00",
+  "generated_at": "2026-12-13T01:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 7.0,
-      "resets_at": "2026-12-18T23:59:59.596196+00:00"
+      "used_pct": 9.0,
+      "resets_at": "2026-12-19T00:00:00.227484+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-13T02:29:59.596176+00:00"
+      "used_pct": 13.0,
+      "resets_at": "2026-12-13T02:30:00.227456+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 34.0,
+      "used_pct": 56.0,
       "resets_at": "2026-12-19T05:36:30+00:00",
-      "as_of": "2026-12-12T17:41:37+00:00",
+      "as_of": "2026-12-12T23:48:51+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 24.0,
-      "resets_at": "2026-12-12T22:37:07+00:00",
-      "as_of": "2026-12-12T17:41:37+00:00",
+      "used_pct": 64.0,
+      "resets_at": "2026-12-13T04:36:38+00:00",
+      "as_of": "2026-12-12T23:48:51+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -94,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1032,
-      "codex_movie": 685,
+      "codex_image": 1044,
+      "codex_movie": 707,
       "muse_image": 304,
       "muse_movie": 164
     },
@@ -218,10 +218,10 @@
       {
         "day": "2026-12-12",
         "tool": "codex",
-        "n": 195
+        "n": 229
       }
     ],
-    "library_indexed": 3498
+    "library_indexed": 3532
   },
   "pr_reviews": [
     {
