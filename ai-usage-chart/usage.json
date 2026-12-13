@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:34:24+00:00",
+  "generated_at": "2026-12-13T04:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 9.0,
-      "resets_at": "2026-12-19T00:00:00.227484+00:00"
+      "resets_at": "2026-12-18T23:59:59.813264+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 13.0,
-      "resets_at": "2026-12-13T02:30:00.227456+00:00"
+      "used_pct": 0.0,
+      "resets_at": null
     },
     {
       "tool": "Codex + ChatGPT",
@@ -95,7 +95,7 @@
     "library": "michael",
     "by_tool": {
       "codex_image": 1044,
-      "codex_movie": 707,
+      "codex_movie": 708,
       "muse_image": 304,
       "muse_movie": 164
     },
@@ -219,9 +219,14 @@
         "day": "2026-12-12",
         "tool": "codex",
         "n": 229
+      },
+      {
+        "day": "2026-12-13",
+        "tool": "codex",
+        "n": 1
       }
     ],
-    "library_indexed": 3532
+    "library_indexed": 3533
   },
   "pr_reviews": [
     {
