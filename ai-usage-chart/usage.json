@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:34:24+00:00",
+  "generated_at": "2026-12-14T10:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 21.0,
-      "resets_at": "2026-12-18T23:59:59.629423+00:00"
+      "resets_at": "2026-12-19T00:00:00.376342+00:00"
     },
     {
       "tool": "Claude",
@@ -17,7 +17,7 @@
       "id": "claude-5h",
       "window": "5 hours",
       "used_pct": 19.0,
-      "resets_at": "2026-12-14T10:49:59.629401+00:00"
+      "resets_at": "2026-12-14T10:50:00.376318+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -37,17 +37,27 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-14T07:36:49+00:00",
+      "resets_at": "2026-12-14T12:36:49+00:00",
       "as_of": "2026-12-13T11:41:09+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse",
-      "plan": "",
+      "id": "muse-week",
+      "plan": "Everyday Usage",
       "source": "live",
-      "window": "?",
-      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
+      "window": "week",
+      "used_pct": 49.0,
+      "resets_at": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 60.0,
+      "resets_at": "2026-12-14T13:34:10+00:00"
     },
     {
       "tool": "ElevenLabs",
@@ -96,8 +106,8 @@
     "by_tool": {
       "codex_image": 1076,
       "codex_movie": 746,
-      "muse_image": 316,
-      "muse_movie": 181
+      "muse_image": 346,
+      "muse_movie": 184
     },
     "days": [
       {
@@ -228,10 +238,10 @@
       {
         "day": "2026-12-14",
         "tool": "muse",
-        "n": 29
+        "n": 62
       }
     ],
-    "library_indexed": 3647
+    "library_indexed": 3680
   },
   "pr_reviews": [
     {
