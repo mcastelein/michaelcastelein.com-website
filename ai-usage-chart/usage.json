@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:34:24+00:00",
+  "generated_at": "2026-12-14T07:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,8 +7,8 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 18.0,
-      "resets_at": "2026-12-19T00:00:00.094661+00:00"
+      "used_pct": 21.0,
+      "resets_at": "2026-12-18T23:59:59.629423+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": null
+      "used_pct": 19.0,
+      "resets_at": "2026-12-14T10:49:59.629401+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -43,11 +43,11 @@
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse-week",
+      "id": "muse",
       "plan": "",
       "source": "live",
-      "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "window": "?",
+      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
     },
     {
       "tool": "ElevenLabs",
@@ -55,8 +55,8 @@
       "window": "month",
       "source": "live",
       "plan": "Starter",
-      "used_pct": 0.0,
-      "detail": "0 of 90,000 characters",
+      "used_pct": 0.3,
+      "detail": "270 of 90,000 characters",
       "resets_at": "2026-12-30T08:39:28+00:00"
     },
     {
@@ -231,7 +231,7 @@
         "n": 29
       }
     ],
-    "library_indexed": 3640
+    "library_indexed": 3647
   },
   "pr_reviews": [
     {
