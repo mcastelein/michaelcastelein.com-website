@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:41:49+00:00",
+  "generated_at": "2026-12-16T16:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -8,7 +8,7 @@
       "id": "claude-week",
       "window": "week",
       "used_pct": 46.0,
-      "resets_at": "2026-12-19T00:00:00.136280+00:00"
+      "resets_at": "2026-12-18T23:59:59.675320+00:00"
     },
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 4.0,
-      "resets_at": "2026-12-16T17:00:00.136256+00:00"
+      "used_pct": 8.0,
+      "resets_at": "2026-12-16T16:59:59.675291+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
