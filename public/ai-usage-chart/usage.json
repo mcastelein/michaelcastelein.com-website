@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:05:31+00:00",
+  "generated_at": "2026-12-17T14:13:42+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,7 +16,7 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 4.0,
+      "used_pct": 7.0,
       "resets_at": "2026-12-17T15:30:00+00:00"
     },
     {
@@ -37,7 +37,7 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-17T13:18:12+00:00",
+      "resets_at": "2026-12-17T18:18:12+00:00",
       "as_of": "2026-12-17T05:51:17+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
@@ -241,7 +241,7 @@
         "n": 39
       }
     ],
-    "library_indexed": 3816
+    "library_indexed": 3820
   },
   "pr_reviews": [
     {
