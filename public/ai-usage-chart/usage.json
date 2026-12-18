@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:34:25+00:00",
+  "generated_at": "2026-12-18T01:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 79.0,
+      "used_pct": 80.0,
       "resets_at": "2026-12-19T00:00:00+00:00"
     },
     {
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 17.0,
-      "resets_at": "2026-12-18T01:30:00+00:00"
+      "used_pct": 0.0,
+      "resets_at": null
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 19.0,
+      "used_pct": 21.0,
       "resets_at": "2026-12-23T19:56:56+00:00",
-      "as_of": "2026-12-17T17:42:29+00:00",
+      "as_of": "2026-12-17T23:50:28+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-18T00:37:06+00:00",
-      "as_of": "2026-12-17T17:42:29+00:00",
+      "used_pct": 13.0,
+      "resets_at": "2026-12-18T04:37:32+00:00",
+      "as_of": "2026-12-17T23:50:28+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -94,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1210,
-      "codex_movie": 802,
+      "codex_image": 1234,
+      "codex_movie": 817,
       "muse_image": 346,
       "muse_movie": 199
     },
@@ -238,10 +238,10 @@
       {
         "day": "2026-12-17",
         "tool": "codex",
-        "n": 117
+        "n": 156
       }
     ],
-    "library_indexed": 3898
+    "library_indexed": 3937
   },
   "pr_reviews": [
     {
