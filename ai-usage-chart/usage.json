@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:34:25+00:00",
+  "generated_at": "2026-12-18T14:39:10+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 21.0,
-      "resets_at": "2026-12-18T08:10:00+00:00"
+      "used_pct": 5.0,
+      "resets_at": "2026-12-18T15:30:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 28.0,
+      "used_pct": 38.0,
       "resets_at": "2026-12-23T19:56:56+00:00",
-      "as_of": "2026-12-18T03:30:49+00:00",
+      "as_of": "2026-12-18T05:30:09+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 58.0,
-      "resets_at": "2026-12-18T04:37:33+00:00",
-      "as_of": "2026-12-18T03:30:49+00:00",
+      "used_pct": 0.0,
+      "resets_at": "2026-12-18T19:37:48+00:00",
+      "as_of": "2026-12-18T05:30:09+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
