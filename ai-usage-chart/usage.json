@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:34:24+00:00",
+  "generated_at": "2026-12-21T14:28:05+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,7 +16,7 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
+      "used_pct": 2.0,
       "resets_at": "2026-12-21T15:30:00+00:00"
     },
     {
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 16.0,
+      "used_pct": 20.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-21T08:50:05+00:00",
+      "as_of": "2026-12-21T12:31:47+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,28 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 24.0,
-      "resets_at": "2026-12-21T13:37:29+00:00",
-      "as_of": "2026-12-21T08:50:05+00:00",
+      "used_pct": 0.0,
+      "resets_at": "2026-12-21T18:37:29+00:00",
+      "as_of": "2026-12-21T12:31:47+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse-week",
-      "plan": "Everyday Usage",
+      "id": "muse",
+      "plan": "",
       "source": "live",
-      "window": "week",
-      "used_pct": 20.0,
-      "resets_at": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 25.0,
-      "resets_at": "2026-12-21T13:34:15+00:00"
+      "window": "?",
+      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
     },
     {
       "tool": "ElevenLabs",
@@ -65,8 +55,8 @@
       "window": "month",
       "source": "live",
       "plan": "Starter",
-      "used_pct": 1.1,
-      "detail": "1,020 of 90,000 characters",
+      "used_pct": 1.5,
+      "detail": "1,324 of 90,000 characters",
       "resets_at": "2026-12-30T08:39:28+00:00"
     },
     {
@@ -104,8 +94,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1460,
-      "codex_movie": 1026,
+      "codex_image": 1484,
+      "codex_movie": 1042,
       "muse_image": 356,
       "muse_movie": 209
     },
@@ -268,7 +258,7 @@
       {
         "day": "2026-12-21",
         "tool": "codex",
-        "n": 140
+        "n": 180
       },
       {
         "day": "2026-12-21",
@@ -276,7 +266,7 @@
         "n": 20
       }
     ],
-    "library_indexed": 4462
+    "library_indexed": 4502
   },
   "pr_reviews": [
     {
