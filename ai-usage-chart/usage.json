@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:27:01+00:00",
+  "generated_at": "2026-12-21T02:10:07+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -15,9 +15,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 61.0,
-      "resets_at": "2026-12-23T19:56:56+00:00",
-      "as_of": "2026-12-19T14:49:14+00:00",
+      "used_pct": 1.0,
+      "resets_at": "2026-12-27T05:22:09+00:00",
+      "as_of": "2026-12-20T05:49:06+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -27,17 +27,17 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-20T08:17:15+00:00",
-      "as_of": "2026-12-19T14:49:14+00:00",
+      "resets_at": "2026-12-21T06:22:09+00:00",
+      "as_of": "2026-12-20T05:49:06+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
-      "id": "muse",
+      "id": "muse-week",
       "plan": "",
       "source": "live",
-      "window": "?",
-      "error": "    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand"
+      "window": "week",
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "ElevenLabs",
@@ -45,8 +45,8 @@
       "window": "month",
       "source": "live",
       "plan": "Starter",
-      "used_pct": 0.6,
-      "detail": "532 of 90,000 characters",
+      "used_pct": 1.1,
+      "detail": "1,020 of 90,000 characters",
       "resets_at": "2026-12-30T08:39:28+00:00"
     },
     {
@@ -84,8 +84,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1378,
-      "codex_movie": 943,
+      "codex_image": 1390,
+      "codex_movie": 956,
       "muse_image": 346,
       "muse_movie": 199
     },
@@ -239,9 +239,14 @@
         "day": "2026-12-19",
         "tool": "codex",
         "n": 147
+      },
+      {
+        "day": "2026-12-20",
+        "tool": "codex",
+        "n": 25
       }
     ],
-    "library_indexed": 4245
+    "library_indexed": 4270
   },
   "pr_reviews": [
     {
