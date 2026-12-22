@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:34:24+00:00",
+  "generated_at": "2026-12-22T16:48:08+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,7 +16,7 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 3.0,
+      "used_pct": 5.0,
       "resets_at": "2026-12-22T20:30:00+00:00"
     },
     {
@@ -36,8 +36,8 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 36.0,
-      "resets_at": "2026-12-22T16:37:36+00:00",
+      "used_pct": 0.0,
+      "resets_at": "2026-12-22T21:37:36+00:00",
       "as_of": "2026-12-22T14:46:15+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
@@ -306,5 +306,182 @@
       "day": "2026-12-11",
       "n": 30
     }
-  ]
+  ],
+  "plan": {
+    "issue": null,
+    "choice": {
+      "claude": {
+        "use": "pr-reviews",
+        "stop": 80
+      },
+      "codex": {
+        "use": "index",
+        "stop": 80
+      },
+      "muse": {
+        "use": "index",
+        "stop": 80
+      },
+      "antigravity": {
+        "use": "prototype"
+      },
+      "grok": {
+        "use": "trends"
+      },
+      "higgsfield": {
+        "use": "b-roll"
+      },
+      "elevenlabs": {
+        "use": "notecards"
+      },
+      "suno": {
+        "use": "intros"
+      }
+    },
+    "options": {
+      "claude": [
+        {
+          "id": "pr-reviews",
+          "title": "Review open work PRs",
+          "auto": true
+        },
+        {
+          "id": "app-feature",
+          "title": "Build a feature for the notecards app"
+        },
+        {
+          "id": "post-drafts",
+          "title": "Draft LinkedIn posts for the week"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ],
+      "codex": [
+        {
+          "id": "index",
+          "title": "Index old photos and videos",
+          "auto": true
+        },
+        {
+          "id": "tidy",
+          "title": "Tidy an old side project"
+        },
+        {
+          "id": "second-opinion",
+          "title": "Second opinion on a side project PR"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ],
+      "muse": [
+        {
+          "id": "index",
+          "title": "Index old photos and videos",
+          "auto": true
+        },
+        {
+          "id": "docs",
+          "title": "Write docs for a side project"
+        },
+        {
+          "id": "tests",
+          "title": "Write tests for a side project"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ],
+      "antigravity": [
+        {
+          "id": "prototype",
+          "title": "Build a small prototype"
+        },
+        {
+          "id": "web-page",
+          "title": "Try a new look for a web page"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ],
+      "grok": [
+        {
+          "id": "trends",
+          "title": "Find trends for content ideas"
+        },
+        {
+          "id": "hooks",
+          "title": "Write hooks for Reels"
+        },
+        {
+          "id": "talk",
+          "title": "Check what people say about a topic"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ],
+      "higgsfield": [
+        {
+          "id": "b-roll",
+          "title": "Make b-roll for Reels"
+        },
+        {
+          "id": "covers",
+          "title": "Make thumbnails and Reel covers"
+        },
+        {
+          "id": "products",
+          "title": "Make product shots for the nails store"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ],
+      "elevenlabs": [
+        {
+          "id": "notecards",
+          "title": "Make Mandarin audio notecards"
+        },
+        {
+          "id": "voiceover",
+          "title": "Make Reel voiceovers"
+        },
+        {
+          "id": "stories",
+          "title": "Make short Mandarin listening stories"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ],
+      "suno": [
+        {
+          "id": "intros",
+          "title": "Make video intros and jingles"
+        },
+        {
+          "id": "background",
+          "title": "Make background tracks"
+        },
+        {
+          "id": "study",
+          "title": "Make songs for Mandarin study"
+        },
+        {
+          "id": "keep",
+          "title": "Keep it for my own work"
+        }
+      ]
+    }
+  }
 }
