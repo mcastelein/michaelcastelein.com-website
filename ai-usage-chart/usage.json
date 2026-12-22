@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T04:09:53+00:00",
+  "generated_at": "2026-12-22T04:24:17+00:00",
   "tools": [
     {
       "tool": "Claude",
-      "plan": "Max",
+      "plan": "Team (5x usage)",
       "source": "live",
       "id": "claude-week",
       "window": "week",
@@ -12,11 +12,11 @@
     },
     {
       "tool": "Claude",
-      "plan": "Max",
+      "plan": "Team (5x usage)",
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
+      "used_pct": 1.0,
       "resets_at": "2026-12-22T09:00:00+00:00"
     },
     {
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 23.0,
+      "used_pct": 26.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-21T17:42:21+00:00",
+      "as_of": "2026-12-22T04:18:23+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,46 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-22T05:37:48+00:00",
-      "as_of": "2026-12-21T17:42:21+00:00",
+      "used_pct": 10.0,
+      "resets_at": "2026-12-22T09:13:30+00:00",
+      "as_of": "2026-12-22T04:18:23+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "",
+      "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "used_pct": 31.0,
+      "resets_at": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 3.0,
+      "resets_at": "2026-12-22T09:10:15+00:00"
+    },
+    {
+      "tool": "Antigravity (Google)",
+      "plan": "Google AI Plus",
+      "source": "live",
+      "id": "antigravity-gemini-weekly",
+      "window": "week",
+      "used_pct": 100,
+      "resets_at": "2026-12-24T01:51:48Z"
+    },
+    {
+      "tool": "Grok",
+      "id": "grok",
+      "plan": "Premium",
+      "window": "week",
+      "source": "live",
+      "used_pct": 96.3,
+      "resets_at": "2026-12-23T16:40:33Z"
     },
     {
       "tool": "ElevenLabs",
@@ -74,28 +102,21 @@
       "detail": "925 of 1,000 credits left"
     },
     {
-      "id": "grok",
-      "tool": "Grok",
-      "plan": "",
-      "window": "month",
-      "note": "No usage API. Add your billing day in manual.json.",
-      "source": "manual"
-    },
-    {
       "id": "suno",
       "tool": "Suno",
-      "plan": "",
+      "plan": "Pro",
       "window": "month",
       "unit": "credits",
-      "note": "No official API. Add plan, credits and billing day in manual.json.",
-      "source": "manual"
+      "note": "No official API. Plan and billing day are from the Suno receipt.",
+      "source": "manual",
+      "resets_at": "2027-01-15T12:00:00+00:00"
     }
   ],
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1539,
-      "codex_movie": 1057,
+      "codex_image": 1551,
+      "codex_movie": 1071,
       "muse_image": 362,
       "muse_movie": 213
     },
@@ -264,9 +285,14 @@
         "day": "2026-12-21",
         "tool": "muse",
         "n": 30
+      },
+      {
+        "day": "2026-12-22",
+        "tool": "codex",
+        "n": 26
       }
     ],
-    "library_indexed": 4582
+    "library_indexed": 4608
   },
   "pr_reviews": [
     {

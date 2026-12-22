@@ -66,8 +66,12 @@ ul.ideas{padding-left:20px;margin:0} ul.ideas li{margin:0 0 8px}
 .cell .dn{color:var(--muted);font-size:11px}
 .cell .ev{display:flex;align-items:center;gap:4px;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.35}
 .cell .ev i{width:8px;height:8px;border-radius:2px;flex:none}
-.cell .rs{font-size:10px;color:var(--burn);font-weight:600}
+.cell .rs{overflow-wrap:anywhere;font-size:10px;color:var(--burn);font-weight:600}
 .cal-sum{font-size:13px;color:var(--muted);margin-top:10px}
+.acct{width:100%;border-collapse:collapse;font-size:14px}
+.acct th{color:var(--muted);font-weight:400;font-size:13px;text-align:left}
+.acct th,.acct td{padding:7px 8px 7px 0;border-bottom:1px solid var(--line)}
+.acct tr:last-child td{border-bottom:0}
 @media (max-width:520px){ .cell{min-height:58px;padding:3px} .cell .ev span{display:none} }
 @media (max-width:520px){ .row{grid-template-columns:70px 1fr} .row .when{grid-column:2;text-align:left} }
 </style>
@@ -76,6 +80,10 @@ ul.ideas{padding-left:20px;margin:0} ul.ideas li{margin:0 0 8px}
 <main>
   <h1>AI usage chart</h1>
   <p class="sub" id="stamp">Loading.</p>
+  <h2>My accounts</h2>
+  <div class="card" id="accts"><div class="note">Loading.</div></div>
+
+  <h2>Usage left</h2>
   <div id="list"></div>
 
   <h2>What the burners did</h2>
@@ -189,6 +197,9 @@ fetch("usage.json", {cache: "no-store"}).then(r => r.json()).then(d => {
     const main = rows.find(r => r.window !== "5 hours") || rows[0];
     return {tool, rows, main, s: score(main)};
   }).sort((a, b) => b.s - a.s);
+  document.getElementById("accts").innerHTML = `<table class="acct"><tr><th>Tool</th><th>Account type</th><th>Next reset</th></tr>` +
+    cards.map(({tool, main}) => `<tr><td>${esc(tool)}</td><td>${esc(main.plan || "Unknown")}</td><td>${main.resets_at
+      ? new Date(main.resets_at).toLocaleDateString("en-US", {month: "short", day: "numeric"}) : "Unknown"}</td></tr>`).join("") + `</table>`;
   document.getElementById("list").innerHTML = cards.map(({tool, rows, main}) => {
     const [cls, label] = status(main);
     const lines = rows.filter(r => r.used_pct != null).map(r => {
