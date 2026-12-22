@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:24:17+00:00",
+  "generated_at": "2026-12-22T04:27:37+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 26.0,
+      "used_pct": 28.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-22T04:18:23+00:00",
+      "as_of": "2026-12-22T04:25:25+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 10.0,
+      "used_pct": 22.0,
       "resets_at": "2026-12-22T09:13:30+00:00",
-      "as_of": "2026-12-22T04:18:23+00:00",
+      "as_of": "2026-12-22T04:25:25+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -78,6 +78,16 @@
       "resets_at": "2026-12-23T16:40:33Z"
     },
     {
+      "tool": "Higgsfield",
+      "id": "higgsfield",
+      "plan": "Plus",
+      "window": "month",
+      "source": "live",
+      "used_pct": 0,
+      "detail": "1,200 of 1,200 credits left",
+      "resets_at": "2027-01-14T12:00:00+00:00"
+    },
+    {
       "tool": "ElevenLabs",
       "id": "elevenlabs",
       "window": "month",
@@ -86,20 +96,6 @@
       "used_pct": 1.5,
       "detail": "1,324 of 90,000 characters",
       "resets_at": "2026-12-30T08:39:28+00:00"
-    },
-    {
-      "id": "higgsfield",
-      "tool": "Higgsfield",
-      "plan": "Plus",
-      "window": "month",
-      "unit": "credits",
-      "limit": 1000,
-      "left": 925,
-      "as_of": "2026-11-13T19:25:00+00:00",
-      "note": "Checked via the Higgsfield MCP. Set reset_day_of_month in manual.json.",
-      "source": "manual",
-      "used_pct": 7.5,
-      "detail": "925 of 1,000 credits left"
     },
     {
       "id": "suno",
@@ -115,8 +111,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1551,
-      "codex_movie": 1071,
+      "codex_image": 1559,
+      "codex_movie": 1077,
       "muse_image": 362,
       "muse_movie": 213
     },
@@ -289,10 +285,10 @@
       {
         "day": "2026-12-22",
         "tool": "codex",
-        "n": 26
+        "n": 40
       }
     ],
-    "library_indexed": 4608
+    "library_indexed": 4622
   },
   "pr_reviews": [
     {
