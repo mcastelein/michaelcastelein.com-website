@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:59:05+00:00",
+  "generated_at": "2026-12-22T07:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,7 +16,7 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 2.0,
+      "used_pct": 6.0,
       "resets_at": "2026-12-22T09:00:00+00:00"
     },
     {
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 28.0,
+      "used_pct": 33.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-22T04:25:25+00:00",
+      "as_of": "2026-12-22T05:47:33+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 22.0,
+      "used_pct": 52.0,
       "resets_at": "2026-12-22T09:13:30+00:00",
-      "as_of": "2026-12-22T04:25:25+00:00",
+      "as_of": "2026-12-22T05:47:33+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -111,8 +111,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1559,
-      "codex_movie": 1077,
+      "codex_image": 1583,
+      "codex_movie": 1093,
       "muse_image": 362,
       "muse_movie": 213
     },
@@ -285,10 +285,10 @@
       {
         "day": "2026-12-22",
         "tool": "codex",
-        "n": 40
+        "n": 80
       }
     ],
-    "library_indexed": 4622
+    "library_indexed": 4668
   },
   "pr_reviews": [
     {
