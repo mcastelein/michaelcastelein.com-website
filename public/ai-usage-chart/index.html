@@ -3,30 +3,101 @@
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="color-scheme" content="dark">
 <title>AI Usage Chart</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<script>
+let theme = "glass"; try { if (localStorage.getItem("usage-theme") === "bar") theme = "bar"; } catch {}
+document.documentElement.dataset.theme = theme;
+</script>
 <style>
 :root{
+  color-scheme:light;
+  --wall:#eaf3ff; --cellar:#ffffff; --panel:#ffffffa6; --line:#c3d8f2;
+  --ink:#0d2547; --muted:#4a6488; --amber:#1259c3; --hot:#c4204b;
+  --codex:#00b894; --muse:#257de0; --claude:#f47230;
+  --grok:#6a4ce2; --antigravity:#f2a600; --elevenlabs:#ec4647; --higgsfield:#ee7fac; --suno:#008a17;
+  --cell:#ffffff80; --today:#ffffff; --on-hot:#fff; --on-main:#fff;
+  --display:"Instrument Sans",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+[data-theme=bar]{
+  color-scheme:dark;
+  --cell:#3a132180; --today:#5a2033; --on-hot:#2b0b17; --on-main:#2b0b17;
   --wall:#2b0b17; --cellar:#1c050d; --panel:#3a1321; --line:#5c2a3a;
   --ink:#fdeee2; --muted:#d3a5a2; --amber:#ffb454; --hot:#ff6f91;
   --codex:#c98500; --muse:#3987e5; --claude:#d55181;
   --display:"Anybody","Arial Black",system-ui,sans-serif;
-  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font:16px/1.5 var(--body);
-  background:radial-gradient(120% 620px at 50% 330px,#6a2030 0%,#451225 38%,var(--wall) 72%) no-repeat var(--wall)}
+  background:radial-gradient(760px 560px at 88% 4%,#8fc0ff 0%,#8fc0ff00 70%),radial-gradient(820px 620px at 2% 460px,#a9d6ff 0%,#a9d6ff00 70%),radial-gradient(900px 700px at 96% 1250px,#b4d0ff 0%,#b4d0ff00 70%),linear-gradient(#f7fbff,#dfecfd) var(--wall)}
+[data-theme=bar] body{background:radial-gradient(120% 620px at 50% 330px,#6a2030 0%,#451225 38%,var(--wall) 72%) no-repeat var(--wall)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
 header.wrap{padding-top:40px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.themes{display:flex;flex:none;padding:3px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}
+.themes button{border:0;background:none;color:var(--muted);font:600 14px/1 var(--body);padding:0 16px;height:36px;border-radius:99px;cursor:pointer}
+.themes button[aria-pressed=true]{background:var(--ink);color:var(--wall)}
+.themes button:focus-visible,summary:focus-visible,.btn:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+[data-theme=glass] .only-bar,[data-theme=bar] .only-glass{display:none}
 h1{font:600 16px/1.3 var(--body);margin:0}
 .stamp{color:var(--muted);font-size:14px;margin:2px 0 0}
 .lead{font:700 clamp(30px,4.6vw,60px)/1.04 var(--display);font-stretch:92%;letter-spacing:-.02em;
   max-width:25ch;margin:34px 0 0;text-wrap:balance;min-height:2.08em}
+[data-theme=glass] .lead{font-size:clamp(28px,4vw,50px);font-weight:600;line-height:1.14;letter-spacing:-.035em;min-height:0}
+[data-theme=glass] h2{font-weight:600;letter-spacing:-.025em}
 h2{font:700 26px/1.15 var(--display);letter-spacing:-.01em;margin:0 0 18px}
 section.wrap{margin-top:88px}
+
+/* the glass theme: every tool is a tube, every tube is a horizontal bar of what is left */
+[data-theme=glass] .pane{background:linear-gradient(160deg,#ffffffb8,#ffffff66);border:1px solid #fff;border-radius:28px;padding:14px 32px;
+  -webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5);box-shadow:0 30px 70px -34px #1c56a870,inset 0 1px 0 #fff}
+.rows{margin-top:36px}
+.row{--c:var(--muse);display:grid;grid-template-columns:172px minmax(0,1fr) 92px 172px;gap:4px 26px;align-items:center;padding:17px 0}
+.row+.row{border-top:1px solid #c3d8f280}
+.row b{display:block;font-size:17px;font-weight:650;line-height:1.3}
+.row .sub{display:block;color:var(--muted);font-size:14px;line-height:1.4}
+.row .big{font:600 34px/1.2 var(--body);letter-spacing:-.045em;text-align:right;font-variant-numeric:tabular-nums}
+.row .big small{font-size:.55em;letter-spacing:0;margin-left:.08em}
+.row .state{margin-top:5px;background:#ffffff80}
+.tube{position:relative;height:34px;border-radius:99px;background:linear-gradient(#c9dcf580,#ffffff80 55%,#ffffffd9);border:1px solid #fff;box-shadow:inset 0 3px 7px #3d6ba638,0 1px 0 #fff}
+.tube i{position:absolute;inset:3px auto 3px 3px;border-radius:99px;min-width:8px;overflow:hidden;transform-origin:left;
+  background:linear-gradient(color-mix(in srgb,var(--c) 72%,#fff),var(--c) 58%,color-mix(in srgb,var(--c) 86%,#fff));
+  box-shadow:0 8px 18px -7px var(--c),inset 0 -2px 5px color-mix(in srgb,var(--c) 70%,#0d2547)}
+.tube i::after{content:"";position:absolute;left:10px;right:10px;top:3px;height:8px;border-radius:99px;background:linear-gradient(#ffffffc7,#ffffff1f)}
+.tube.none{border:1px dashed #9ab6da;background:none;box-shadow:none}
+.tube u{position:absolute;top:-6px;bottom:-6px;width:2px;margin-left:-1px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 1.5px #ffffffd9}
+.mini{display:flex;align-items:center;gap:10px;margin-top:9px;color:var(--muted);font-size:13px;line-height:1.2}
+.mini span{flex:none}
+.mini .tube{flex:0 1 220px;height:10px;box-shadow:inset 0 1px 3px #3d6ba638} .mini .tube i{inset:1px auto 1px 1px;min-width:4px;box-shadow:none} .mini .tube i::after{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .fill .tube i{animation:fill 1.1s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--n)*60ms)}
+  @keyframes fill{from{transform:scaleX(0)}}
+}
+[data-theme=glass] .key{margin-top:18px} [data-theme=glass] .key i{width:2px;height:16px;border:0;background:var(--ink);vertical-align:-3px;margin:0 9px 0 2px}
+
+/* the plan: where spare usage goes */
+.intro{color:var(--muted);margin:-8px 0 16px;max-width:70ch}
+[data-theme=glass] .plan{margin-top:0}
+.job{border-top:1px solid var(--line)} .job:first-child{border-top:0}
+[data-theme=bar] .job:last-child{border-bottom:1px solid var(--line)}
+.job summary{display:grid;grid-template-columns:172px minmax(0,1fr) auto;gap:4px 26px;align-items:center;padding:16px 0;cursor:pointer;list-style:none}
+.job summary::-webkit-details-marker{display:none}
+.job b{display:block;font-weight:650;line-height:1.35} .job .sub{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.btn{font:600 14px/1 var(--body);height:40px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center}
+.btn.main{background:var(--amber);border-color:var(--amber);color:var(--on-main)}
+.job[open] .btn .c,.job:not([open]) .btn .o{display:none}
+.opts{border:0;margin:0;padding:0 0 20px 198px;display:grid;gap:2px}
+.opts label{display:flex;align-items:baseline;gap:10px;padding:8px 12px;margin-left:-12px;border-radius:10px;cursor:pointer;line-height:1.35}
+.opts label:hover{background:var(--panel)}
+.opts input{accent-color:var(--amber)} .opts label input{flex:none;margin:0;width:16px;height:16px;position:relative;top:2px}
+.opts em{font-style:normal;color:var(--muted);font-size:14px}
+.stop{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:10px;font-size:15px} .stop input{width:200px;height:32px} .stop.off{opacity:.45}
+.savebar{position:sticky;bottom:16px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:20px;padding:12px 14px 12px 20px;border-radius:22px;background:var(--cellar);border:1px solid var(--line);box-shadow:0 18px 44px -16px #0d254766}
+.savebar p{margin:0;flex:1 1 260px;font-size:15px;line-height:1.4} .savebar[hidden]{display:none}
+.planstate{color:var(--muted);font-size:14px;margin:16px 0 0;max-width:78ch}
 
 /* the bar */
 .bar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-top:20px}
@@ -39,7 +110,7 @@ section.wrap{margin-top:88px}
 .name{display:block;font-weight:650;margin-top:8px;line-height:1.25}
 .when,.short{display:block;color:var(--muted);font-size:14px;line-height:1.4}
 .state{display:inline-block;margin-top:8px;font-size:13px;font-weight:650;line-height:1.3;padding:3px 10px;border-radius:99px;border:1px solid var(--line)}
-.state.now{background:var(--hot);border-color:var(--hot);color:#2b0b17}
+.state.now{background:var(--hot);border-color:var(--hot);color:var(--on-hot)}
 .state.more{border-color:var(--amber);color:var(--amber)}
 .glass:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:6px}
 .key{color:var(--muted);font-size:14px;margin:30px 0 0;max-width:78ch}
@@ -51,7 +122,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}
 th{text-align:left;font-weight:500;color:var(--muted);font-size:14px;padding:0 18px 10px 0}
 td{padding:14px 18px 14px 0;border-top:1px solid var(--line);vertical-align:top}
 td:first-child{font-weight:650;white-space:nowrap}
-td:nth-child(2){white-space:nowrap} td:nth-child(3){width:30%} td:nth-child(5){width:36%}
+td:nth-child(2){white-space:nowrap} td:nth-child(3){width:46%}
 td.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
 td .sub{display:block;color:var(--muted);font-size:14px}
 td .err{display:block;color:var(--hot)}
@@ -67,9 +138,9 @@ tr{transition:background .2s} tr.on td{background:var(--panel)}
 .cal-head button:disabled{opacity:.35;cursor:default}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
 .dow{font-size:13px;color:var(--muted);padding:0 0 4px 8px}
-.cell{min-height:92px;background:#3a132180;border-radius:4px;padding:6px 8px 8px;font-size:13px;min-width:0;line-height:1.3}
+.cell{min-height:92px;background:var(--cell);border-radius:4px;padding:6px 8px 8px;font-size:13px;min-width:0;line-height:1.3}
 .cell.out{visibility:hidden}
-.cell.today{background:#5a2033;box-shadow:inset 0 0 0 2px var(--amber)}
+.cell.today{background:var(--today);box-shadow:inset 0 0 0 2px var(--amber)}
 .dn{color:var(--muted);font-size:13px;margin-bottom:4px}
 .ev{display:grid;grid-template-columns:2.2em 1fr;gap:4px;align-items:center;font-variant-numeric:tabular-nums}
 .ev i{display:block;height:7px;min-width:3px;border-radius:0 4px 4px 0}
@@ -79,17 +150,23 @@ tr{transition:background .2s} tr.on td{background:var(--panel)}
 .tally{margin:0} .tally div+div{margin-top:24px} .tally dt{color:var(--muted);font-size:14px}
 .tally dd{margin:0;font:700 30px/1.15 var(--display);font-variant-numeric:tabular-nums}
 .tally dd span{display:block;font:400 14px/1.4 var(--body);color:var(--muted)}
+[data-theme=glass] .calpane{padding-block:26px}
 .foot{color:var(--muted);font-size:14px;margin:28px 0 90px;max-width:78ch}
 #tip{position:fixed;z-index:9;pointer-events:none;background:var(--cellar);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;line-height:1.45;white-space:pre-line;opacity:0;transition:opacity .12s;max-width:240px}
 
 @media (max-width:1000px){
   .bar{grid-template-columns:repeat(4,minmax(0,1fr))}
   .shelf{grid-column:1/-1}
+  .row{grid-template-columns:150px minmax(0,1fr) 84px;gap:8px 20px} .row .end{grid-column:2/-1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px} .row .state{margin:0}
   .work{grid-template-columns:1fr;gap:32px}
   .tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px} .tally div+div{margin:0}
 }
 @media (max-width:560px){
   .wrap{padding:0 16px}
+  [data-theme=glass] .pane{padding:8px 16px;border-radius:22px} [data-theme=glass] .calpane{padding-block:18px}
+  .row{grid-template-columns:minmax(0,1fr) auto} .row .mid,.row .end{grid-column:1/-1} .row .big{grid-row:1;grid-column:2}
+  .job summary{grid-template-columns:minmax(0,1fr) auto} .job .what{grid-column:1/-1;grid-row:2} .opts{padding-left:12px}
+  .themes button{padding:0 12px}
   .bar{grid-template-columns:repeat(2,minmax(0,1fr))}
   .glass canvas{height:230px}
   .cell{min-height:64px;padding:4px} .ev{grid-template-columns:1fr;gap:0} .ev i{height:4px}
@@ -102,37 +179,38 @@ tr{transition:background .2s} tr.on td{background:var(--panel)}
 </head>
 <body>
 <header class="wrap">
-  <h1>AI usage chart</h1>
-  <p class="stamp" id="stamp">Loading usage.</p>
+  <div class="top">
+    <div><h1>AI usage chart</h1><p class="stamp" id="stamp">Loading usage.</p></div>
+    <div class="themes" role="group" aria-label="Theme"><button type="button" data-set="glass">Glass</button><button type="button" data-set="bar">Bar</button></div>
+  </div>
   <p class="lead" id="lead"></p>
 </header>
 <main>
   <div class="wrap">
-    <div class="bar" id="bar"></div>
-    <p class="key"><i></i>The dashed line is an even pace. A drink above the line means usage you may lose at the reset. The small glass is the 5-hour limit. An upside-down glass is empty.</p>
+    <div class="only-glass rows pane" id="rows"></div>
+    <p class="key only-glass"><i></i>The dark mark is an even pace. A bar that goes past the mark means usage you may lose at the reset.</p>
+    <div class="bar only-bar" id="bar"></div>
+    <p class="key only-bar"><i></i>The dashed line is an even pace. A drink above the line means usage you may lose at the reset. The small glass is the 5-hour limit. An upside-down glass is empty.</p>
   </div>
-  <section class="wrap">
+  <section class="wrap" id="plansec">
+    <h2>Where spare usage goes</h2>
+    <p class="intro">Pick one job for each tool. Some jobs run by themselves. The others are ideas that you start.</p>
+    <div class="plan pane" id="plan"></div>
+    <div class="savebar" id="savebar" hidden><p id="savemsg"></p><button type="button" class="btn" id="undo">Undo</button><button type="button" class="btn main" id="save">Save plan</button></div>
+    <p class="planstate" id="planstate" role="status"></p>
+  </section>
+  <section class="wrap only-bar">
     <h2>My accounts</h2>
-    <div class="scroll"><table><thead><tr><th>Tool</th><th>Account type</th><th>Left</th><th>Resets</th><th>Good use for it</th></tr></thead><tbody id="accts"></tbody></table></div>
+    <div class="scroll"><table><thead><tr><th>Tool</th><th>Account type</th><th>Left</th><th>Resets</th></tr></thead><tbody id="accts"></tbody></table></div>
   </section>
   <section class="wrap">
     <h2>Work done with spare usage</h2>
-    <div class="work"><div id="calbox"></div><dl class="tally" id="tally"></dl></div>
-    <p class="foot">Codex and Muse index old photos and videos from before Jul 28, 2026, every 3 hours. Each stops at 80% of its week or 5-hour limit. Claude never does this job. Claude reviews open work PRs when its week is about to reset. Those reviews stay on my computer.</p>
+    <div class="work pane calpane"><div id="calbox"></div><dl class="tally" id="tally"></dl></div>
+    <p class="foot">Codex and Muse index old photos and videos from before Jul 28, 2026, every 3 hours. No automatic job goes over 80% of a week or a 5-hour limit. Claude never does this job. Claude reviews open work PRs when its week is about to reset. Those reviews stay on my computer.</p>
   </section>
 </main>
 <div id="tip" role="status"></div>
 <script>
-const USE = {
-  "Claude": "Review open PRs at work. Runs by itself near the weekly reset.",
-  "Codex + ChatGPT": "Index the video backlog (automatic). Second-opinion PR reviews, or tidy an old side project.",
-  "Muse (Meta)": "Index the video backlog (automatic). Docs and tests on low-stakes repos.",
-  "Antigravity (Google)": "Small coding jobs and quick prototypes.",
-  "Grok": "Trend research for content ideas.",
-  "Higgsfield": "B-roll, thumbnails and Reel covers. Product shots for the nails store.",
-  "ElevenLabs": "Mandarin audio notecards and Reel voiceovers.",
-  "Suno": "Intros, jingles and background tracks for videos."
-};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -160,7 +238,7 @@ function read(rows){
   else if (ms != null && ms < 36 * 36e5 && left >= 25) state = ["now", "Use it now"];
   else if (spare != null && spare >= 25) state = ["more", "Use more"];
   else if (spare != null && spare <= -15) state = ["", "Going fast"];
-  return {tool: main.tool, rows, main, five, left, five5: leftOf(five), ms, pace, spare, state};
+  return {tool: main.tool, key: main.id.split("-")[0], rows, main, five, left, five5: leftOf(five), ms, pace, spare, state};
 }
 
 /* One canvas per tool: a tumbler (week or month) and, if there is one, a shot glass (5 hours).
@@ -272,7 +350,7 @@ function drawBar(list){
       // the number gets wider when more is left
       t.innerHTML = `<span class="pct" style="font-stretch:${d.left == null ? 100 : Math.round(55 + d.left * .75)}%">${d.left == null ? "?" : pctText(d.left) + "<small>%</small>"}</span>
         <span class="name">${esc(short(d.tool))}</span><span class="when">${when(d.ms)}</span>
-        ${d.five5 != null ? `<span class="short">5-hour limit: ${pctText(d.five5)}% left</span>` : ""}<span class="state ${d.state[0]}">${d.state[1]}</span>`;
+        ${d.five5 != null ? `<span class="short">5 hours: ${pctText(d.five5)}% left</span>` : ""}<span class="state ${d.state[0]}">${d.state[1]}</span>`;
       bar.append(t);
       const g = new Glass(els[i], d, s + i); glasses.push(g);
       const tr = document.querySelector(`[data-tool="${CSS.escape(d.tool)}"]`);
@@ -283,13 +361,92 @@ function drawBar(list){
   run();
 }
 
+function drawRows(list){
+  $("rows").classList.add("fill");
+  $("rows").innerHTML = list.map((d, n) => {
+    const err = d.rows.map(r => r.error).find(Boolean), note = err || (d.left == null ? d.main.note : d.main.detail);
+    return `<div class="row" style="--n:${n};--c:var(--${esc(d.key)})"><div><b>${esc(short(d.tool))}</b><span class="sub">${esc(d.main.plan || "")}</span></div>
+      <div class="mid"><div class="tube${d.left == null ? " none" : ""}">${d.left >= .5 ? `<i style="width:calc(${d.left}% - 6px)"></i>` : ""}${d.pace == null || d.left == null ? "" : `<u style="left:${Math.min(99, Math.max(1, d.pace))}%"></u>`}</div>
+        ${d.five5 != null ? `<div class="mini"><span>5-hour limit</span><div class="tube">${d.five5 >= .5 ? `<i style="width:calc(${d.five5}% - 2px)"></i>` : ""}</div><span>${pctText(d.five5)}% left</span></div>` : ""}
+        ${note ? `<div class="mini">${esc(note)}</div>` : ""}</div>
+      <div class="big">${d.left == null ? "?" : pctText(d.left) + "<small>%</small>"}</div>
+      <div class="end"><span class="sub">${when(d.ms)}</span><span class="state ${d.state[0]}">${d.state[1]}</span></div></div>`;
+  }).join("");
+  $("rows").querySelectorAll(".row").forEach((el, i) => { const d = list[i];
+    tipOn(el.querySelector(".tube"), `${d.tool}\n${d.left == null ? "No reading" : pctText(d.left) + "% left"}${d.pace == null ? "" : `\nEven pace: ${Math.round(d.pace)}%`}`); });
+}
+
+/* The plan. Saving opens a prefilled GitHub issue. Only issues opened by the owner count, here and on the computer. */
+const REPO = "mcastelein/michaelcastelein.com-website", TITLE = "AI usage plan";
+let P, saved, draft, savedNo, LIST;
+const copy = o => JSON.parse(JSON.stringify(o)), optOf = (k, id) => P.options[k].find(o => o.id === id);
+function clean(raw){
+  const out = {};
+  for (const [k, opts] of Object.entries(P.options)) {
+    const r = raw && raw[k] || {}; out[k] = {use: opts.some(o => o.id === r.use) ? r.use : opts[0].id};
+    if (opts[0].auto) out[k].stop = Number.isInteger(r.stop) ? Math.min(80, Math.max(20, r.stop)) : 80;
+  }
+  return out;
+}
+function how(d){
+  const c = draft[d.key], o = optOf(d.key, c.use), used = d.left == null ? null : 100 - d.left;
+  if (c.use === "keep") return "Nothing runs by itself.";
+  if (!o.auto) return d.left != null && d.left < 5 ? `Your idea for after the reset. ${when(d.ms)}.` : "You start this one.";
+  if (used != null && used >= c.stop) return `Runs by itself. Paused now, because ${Math.round(used)}% of the week is used. The stop line is ${c.stop}%.`;
+  if (d.key === "claude") {
+    const at = d.main.resets_at && new Date(new Date(d.main.resets_at) - 12 * 36e5);
+    return `Runs by itself in the last 12 hours before the reset${at && at > Date.now() ? `, from ${at.toLocaleString("en-US", {weekday: "short", month: "short", day: "numeric", hour: "numeric"})}` : ""}. Stops at ${c.stop}% used.`;
+  }
+  return `Runs by itself every 3 hours. ${used == null ? `Stops at ${c.stop}% used.` : `It can use ${Math.round(c.stop - used)}% more of this week, then it stops.`}`;
+}
+function drawPlan(){
+  $("plan").innerHTML = LIST.filter(d => P.options[d.key]).map(d => { const k = d.key, c = draft[k];
+    return `<details class="job" data-k="${k}"><summary><span><b>${esc(short(d.tool))}</b><span class="sub">${d.left == null ? "No reading" : pctText(d.left) + "% left"}</span></span>
+      <span class="what"><b></b><span class="sub"></span></span><span class="btn"><span class="c">Change</span><span class="o">Close</span></span></summary>
+      <fieldset class="opts" aria-label="Job for ${esc(short(d.tool))}">${P.options[k].map(o => `<label><input type="radio" name="use-${k}" value="${o.id}" ${o.id === c.use ? "checked" : ""}><span>${esc(o.title)} ${o.auto ? "<em>Runs by itself</em>" : ""}</span></label>`).join("")}
+      ${c.stop ? `<div class="stop"><label for="stop-${k}" style="padding:0;margin:0">Stop when this much is used</label><input type="range" id="stop-${k}" min="20" max="80" step="10" value="${c.stop}"><output for="stop-${k}"></output></div>` : ""}</fieldset></details>`; }).join("");
+  $("plan").oninput = e => { const k = e.target.closest(".job").dataset.k; if (e.target.type === "radio") draft[k].use = e.target.value; else draft[k].stop = +e.target.value; planText(); };
+  planText();
+}
+function planText(){
+  document.querySelectorAll(".job").forEach(el => { const k = el.dataset.k, c = draft[k], d = LIST.find(x => x.key === k);
+    el.querySelector(".what b").textContent = optOf(k, c.use).title; el.querySelector(".what .sub").textContent = how(d);
+    const s = el.querySelector(".stop"); if (s) { s.querySelector("output").textContent = c.stop + "%"; s.classList.toggle("off", !optOf(k, c.use).auto); } });
+  const n = Object.keys(draft).filter(k => JSON.stringify(draft[k]) !== JSON.stringify(saved[k])).length;
+  $("savebar").hidden = !n;
+  $("savemsg").textContent = `${n} ${n === 1 ? "tool" : "tools"} changed. Save opens GitHub with your plan filled in. Press Create there.`;
+  $("planstate").textContent = savedNo > (P.issue || 0) ? "Plan saved. Your computer picks it up the next time a job runs, in 3 hours or less." : "Your computer uses this plan now.";
+}
+async function savedPlan(){ // a plan saved after the last refresh of usage.json
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/issues?creator=${REPO.split("/")[0]}&state=all&per_page=50`, {cache: "no-store"});
+    if (!r.ok) return;
+    for (const i of (await r.json()).sort((a, b) => b.number - a.number)) {
+      if (i.title !== TITLE || i.user.login !== REPO.split("/")[0] || i.pull_request) continue;
+      const m = /```json\s*(\{[\s\S]*?\})\s*```/.exec(i.body || ""); let raw; try { raw = JSON.parse(m[1]); } catch { continue; }
+      if (i.number > (savedNo || 0)) { savedNo = i.number; saved = clean(raw); draft = copy(saved); drawPlan(); }
+      return;
+    }
+  } catch {}
+}
+function plan(d, list){
+  if (!d.plan) { $("plansec").hidden = true; return; }
+  P = d.plan; LIST = list; savedNo = P.issue; saved = clean(P.choice); draft = copy(saved); drawPlan(); savedPlan();
+  $("undo").onclick = () => { draft = copy(saved); drawPlan(); };
+  $("save").onclick = () => {
+    const say = LIST.filter(x => draft[x.key]).map(x => `- ${short(x.tool)}: ${optOf(x.key, draft[x.key].use).title}${optOf(x.key, draft[x.key].use).auto ? `, stop at ${draft[x.key].stop}%` : ""}`).join("\n");
+    open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(TITLE)}&body=${encodeURIComponent(say + "\n\n```json\n" + JSON.stringify(draft) + "\n```\n")}`, "_blank", "noopener");
+  };
+  addEventListener("focus", savedPlan);
+}
+
 function accounts(list){
   $("accts").innerHTML = list.map(d => {
     const errs = d.rows.filter(r => r.error).map(r => `<span class="err">${esc(r.error)}</span>`).join("");
     const date = d.main.resets_at ? new Date(d.main.resets_at).toLocaleDateString("en-US", {month: "short", day: "numeric"}) : "Unknown";
     return `<tr data-tool="${esc(d.tool)}"><td>${esc(d.tool)}</td><td>${esc(d.main.plan || "Unknown")}</td>
       <td>${d.left == null ? esc(errs ? "" : d.main.note || "No reading") : pctText(d.left) + `% of the ${esc(d.main.window)}`}${d.main.detail ? `<span class="sub">${esc(d.main.detail)}</span>` : ""}${errs}</td>
-      <td class="nw">${date}</td><td>${esc(USE[d.tool] || "")}</td></tr>`;
+      <td class="nw">${date}</td></tr>`;
   }).join("");
 }
 
@@ -339,9 +496,13 @@ fetch("usage.json", {cache: "no-store"}).then(r => r.json()).then(async d => {
   const groups = {}; for (const t of d.tools) (groups[t.tool] ||= []).push(t);
   const list = Object.values(groups).map(read).sort((a, b) => (a.ms ?? Infinity) - (b.ms ?? Infinity));
   lead(list); accounts(list);
-  drawBar(list);
+  const show = () => { document.querySelectorAll(".themes button").forEach(b => b.setAttribute("aria-pressed", b.dataset.set === theme)); theme === "bar" ? drawBar(list) : drawRows(list); };
+  document.querySelectorAll(".themes button").forEach(b => b.onclick = () => { if (theme === b.dataset.set) return; theme = document.documentElement.dataset.theme = b.dataset.set; try { localStorage.setItem("usage-theme", theme); } catch {} show(); });
+  show();
+  try { plan(d, list); } catch (e) { $("plan").textContent = "The plan could not load."; }
   try { work(d); } catch (e) { $("calbox").textContent = "The calendar could not load."; }
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => {
+    if (theme !== "bar") return;
     const per = innerWidth <= 560 ? 2 : innerWidth <= 1000 ? 4 : list.length;
     if (per !== +$("bar").dataset.per) drawBar(list); else glasses.forEach(g => g.fit()); }, 120); });
 }).catch(() => { $("stamp").textContent = "Could not load the usage numbers. Reload the page to try again."; });
