@@ -3,241 +3,348 @@
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
 <title>AI Usage Chart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f6f4ef; --card:#fffdf8; --ink:#1d1b17; --muted:#6c675d; --line:#e4dfd4;
-  --track:#ebe6da; --burn:#d9480f; --ok:#2f7d4f; --low:#8a6d00; --unk:#8b8578; --accent:#1d1b17;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#141311; --card:#1d1b18; --ink:#f0ece3; --muted:#a39d90; --line:#2e2b26;
-    --track:#2c2924; --burn:#ff7a3d; --ok:#5cc489; --low:#e0b93a; --unk:#8b8578; --accent:#f0ece3;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#141311; --card:#1d1b18; --ink:#f0ece3; --muted:#a39d90; --line:#2e2b26;
-  --track:#2c2924; --burn:#ff7a3d; --ok:#5cc489; --low:#e0b93a; --unk:#8b8578; --accent:#f0ece3;
+  --wall:#2b0b17; --cellar:#1c050d; --panel:#3a1321; --line:#5c2a3a;
+  --ink:#fdeee2; --muted:#d3a5a2; --amber:#ffb454; --hot:#ff6f91;
+  --codex:#c98500; --muse:#3987e5; --claude:#d55181;
+  --display:"Anybody","Arial Black",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:860px;margin:0 auto;padding:32px 16px 64px}
-h1{font-size:28px;margin:0 0 4px;letter-spacing:-.01em}
-h2{font-size:18px;margin:40px 0 12px}
-.sub{color:var(--muted);font-size:14px;margin:0 0 24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 12px}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.name{font-weight:650;font-size:17px}
-.plan{color:var(--muted);font-size:13px;margin-left:6px;font-weight:400}
-.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;color:#fff;white-space:nowrap}
-.tag.burn{background:var(--burn)} .tag.ok{background:var(--ok)} .tag.low{background:var(--low)} .tag.unk{background:var(--unk)}
-.row{display:grid;grid-template-columns:80px 1fr 160px;gap:10px;align-items:center;margin-top:10px;font-size:14px}
-.row .lbl{color:var(--muted)}
-.bar{height:12px;background:var(--track);border-radius:99px;overflow:hidden}
-.bar>i{display:block;height:100%;background:var(--accent);border-radius:99px}
-.bar.burn>i{background:var(--burn)}
-.row .when{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
-.note{color:var(--muted);font-size:13px;margin-top:8px}
-.err{color:var(--burn);font-size:13px;margin-top:8px}
-.burnidea{font-size:13px;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
-.burnidea b{font-weight:600}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
-.stat{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
-.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
-.stat span{color:var(--muted);font-size:13px}
-.days{display:flex;align-items:flex-end;gap:6px;height:110px;margin-top:16px;border-bottom:1px solid var(--line)}
-.day{flex:1;display:flex;flex-direction:column-reverse;min-width:0}
-.day i{display:block}
-.day i.codex{background:var(--accent)} .day i.muse{background:var(--burn)}
-.dlbl{display:flex;gap:6px;font-size:11px;color:var(--muted);margin-top:4px}
-.dlbl span{flex:1;text-align:center;min-width:0}
-.key{font-size:13px;color:var(--muted);margin-top:10px}
-.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;vertical-align:-1px}
-ul.ideas{padding-left:20px;margin:0} ul.ideas li{margin:0 0 8px}
-.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.cal-head b{font-size:17px}
-.cal-head button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:4px 12px;font:inherit;cursor:pointer}
+body{margin:0;color:var(--ink);font:16px/1.5 var(--body);
+  background:radial-gradient(120% 620px at 50% 330px,#6a2030 0%,#451225 38%,var(--wall) 72%) no-repeat var(--wall)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+header.wrap{padding-top:40px}
+h1{font:600 16px/1.3 var(--body);margin:0}
+.stamp{color:var(--muted);font-size:14px;margin:2px 0 0}
+.lead{font:700 clamp(30px,4.6vw,60px)/1.04 var(--display);font-stretch:92%;letter-spacing:-.02em;
+  max-width:25ch;margin:34px 0 0;text-wrap:balance;min-height:2.08em}
+h2{font:700 26px/1.15 var(--display);letter-spacing:-.01em;margin:0 0 18px}
+section.wrap{margin-top:88px}
+
+/* the bar */
+.bar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-top:20px}
+.glass{min-width:0;cursor:pointer;background:none;border:0;color:inherit;font:inherit;padding:0;text-align:center}
+.glass canvas{display:block;width:100%;height:310px;touch-action:pan-y}
+.shelf{height:12px;background:linear-gradient(#ffd9a0,#c9683a 22%,#6b2418 60%,#3a0f12);box-shadow:0 14px 50px 4px #ff9b4a40}
+.tag{padding:22px 6px 0}
+.pct{display:block;font:800 38px/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.pct small{font-size:.5em;font-weight:700;letter-spacing:0;font-stretch:100%;margin-left:.12em}
+.name{display:block;font-weight:650;margin-top:8px;line-height:1.25}
+.when,.short{display:block;color:var(--muted);font-size:14px;line-height:1.4}
+.state{display:inline-block;margin-top:8px;font-size:13px;font-weight:650;line-height:1.3;padding:3px 10px;border-radius:99px;border:1px solid var(--line)}
+.state.now{background:var(--hot);border-color:var(--hot);color:#2b0b17}
+.state.more{border-color:var(--amber);color:var(--amber)}
+.glass:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:6px}
+.key{color:var(--muted);font-size:14px;margin:30px 0 0;max-width:78ch}
+.key i{display:inline-block;width:24px;border-top:2px dashed var(--ink);vertical-align:4px;margin-right:6px}
+
+/* accounts */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:500;color:var(--muted);font-size:14px;padding:0 18px 10px 0}
+td{padding:14px 18px 14px 0;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:650;white-space:nowrap}
+td:nth-child(2){white-space:nowrap} td:nth-child(3){width:30%} td:nth-child(5){width:36%}
+td.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
+td .sub{display:block;color:var(--muted);font-size:14px}
+td .err{display:block;color:var(--hot)}
+tr{transition:background .2s} tr.on td{background:var(--panel)}
+
+/* work done */
+.work{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:48px;align-items:start}
+.cal-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.cal-head b{font-size:17px;min-width:9.5em;text-align:center}
+.cal-head button{background:var(--panel);border:0;color:var(--ink);border-radius:8px;width:40px;height:40px;font:inherit;font-size:20px;cursor:pointer}
+.cal-head button:hover:not(:disabled){background:var(--line)}
+.cal-head button:focus-visible{outline:2px solid var(--amber)}
 .cal-head button:disabled{opacity:.35;cursor:default}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
-.cal .dow{font-size:12px;color:var(--muted);text-align:center;padding-bottom:2px}
-.cell{min-height:78px;border:1px solid var(--line);border-radius:8px;padding:4px 6px;font-size:12px;min-width:0;overflow:hidden}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.dow{font-size:13px;color:var(--muted);padding:0 0 4px 8px}
+.cell{min-height:92px;background:#3a132180;border-radius:4px;padding:6px 8px 8px;font-size:13px;min-width:0;line-height:1.3}
 .cell.out{visibility:hidden}
-.cell.today{outline:2px solid var(--burn);outline-offset:-1px}
-.cell .dn{color:var(--muted);font-size:11px}
-.cell .ev{display:flex;align-items:center;gap:4px;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.35}
-.cell .ev i{width:8px;height:8px;border-radius:2px;flex:none}
-.cell .rs{overflow-wrap:anywhere;font-size:10px;color:var(--burn);font-weight:600}
-.cal-sum{font-size:13px;color:var(--muted);margin-top:10px}
-.acct{width:100%;border-collapse:collapse;font-size:14px}
-.acct th{color:var(--muted);font-weight:400;font-size:13px;text-align:left}
-.acct th,.acct td{padding:7px 8px 7px 0;border-bottom:1px solid var(--line)}
-.acct tr:last-child td{border-bottom:0}
-@media (max-width:520px){ .cell{min-height:58px;padding:3px} .cell .ev span{display:none} }
-@media (max-width:520px){ .row{grid-template-columns:70px 1fr} .row .when{grid-column:2;text-align:left} }
+.cell.today{background:#5a2033;box-shadow:inset 0 0 0 2px var(--amber)}
+.dn{color:var(--muted);font-size:13px;margin-bottom:4px}
+.ev{display:grid;grid-template-columns:2.2em 1fr;gap:4px;align-items:center;font-variant-numeric:tabular-nums}
+.ev i{display:block;height:7px;min-width:3px;border-radius:0 4px 4px 0}
+.rs{color:var(--amber);overflow-wrap:anywhere;font-size:12px;margin-top:3px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;color:var(--muted);font-size:14px;margin-top:14px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.tally{margin:0} .tally div+div{margin-top:24px} .tally dt{color:var(--muted);font-size:14px}
+.tally dd{margin:0;font:700 30px/1.15 var(--display);font-variant-numeric:tabular-nums}
+.tally dd span{display:block;font:400 14px/1.4 var(--body);color:var(--muted)}
+.foot{color:var(--muted);font-size:14px;margin:28px 0 90px;max-width:78ch}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--cellar);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;line-height:1.45;white-space:pre-line;opacity:0;transition:opacity .12s;max-width:240px}
+
+@media (max-width:1000px){
+  .bar{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .shelf{grid-column:1/-1}
+  .work{grid-template-columns:1fr;gap:32px}
+  .tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px} .tally div+div{margin:0}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .bar{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .glass canvas{height:230px}
+  .cell{min-height:64px;padding:4px} .ev{grid-template-columns:1fr;gap:0} .ev i{height:4px}
+  .dow{padding-left:4px} .rs{font-size:10px}
+  thead{display:none} tr{display:block;padding:14px 0;border-top:1px solid var(--line)}
+  td,td:first-child,td.nw,td:nth-child(n){display:block;width:auto;border:0;padding:0 0 4px;white-space:normal} td:first-child{font-size:17px} td.nw::before{content:"Resets "}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main>
+<header class="wrap">
   <h1>AI usage chart</h1>
-  <p class="sub" id="stamp">Loading.</p>
-  <h2>My accounts</h2>
-  <div class="card" id="accts"><div class="note">Loading.</div></div>
-
-  <h2>Usage left</h2>
-  <div id="list"></div>
-
-  <h2>What the burners did</h2>
-  <div class="card" id="calbox"><div class="note">Loading.</div></div>
-
-  <h2>Video search backlog indexing</h2>
-  <div class="card" id="idx"><div class="note">Loading.</div></div>
-
-  <h2>Ways to burn spare usage</h2>
-  <div class="card">
-    <ul class="ideas">
-      <li><b>Claude Code:</b> review open PRs at work. Reviews save to a local folder, never posted. Runs by itself when a weekly reset is close.</li>
-      <li><b>Codex:</b> second-opinion PR reviews, or tidy and test an old side project.</li>
-      <li><b>Codex and Muse:</b> index the video search backlog in place of the paid Gemini API. Runs every 3 hours, stops at 80% of the week or 5-hour window.</li>
-      <li><b>Higgsfield:</b> b-roll, thumbnails and Reel covers for travel content. Product shots for the nails store.</li>
-      <li><b>ElevenLabs:</b> Mandarin audio notecards, voiceovers for Reels.</li>
-      <li><b>Suno:</b> intros, jingles and background tracks for videos.</li>
-      <li><b>Grok:</b> trend research for content ideas.</li>
-      <li><b>Muse:</b> code chores on low-stakes repos, like docs and tests.</li>
-    </ul>
+  <p class="stamp" id="stamp">Loading usage.</p>
+  <p class="lead" id="lead"></p>
+</header>
+<main>
+  <div class="wrap">
+    <div class="bar" id="bar"></div>
+    <p class="key"><i></i>The dashed line is an even pace. A drink above the line means usage you may lose at the reset. The small glass is the 5-hour limit. An upside-down glass is empty.</p>
   </div>
+  <section class="wrap">
+    <h2>My accounts</h2>
+    <div class="scroll"><table><thead><tr><th>Tool</th><th>Account type</th><th>Left</th><th>Resets</th><th>Good use for it</th></tr></thead><tbody id="accts"></tbody></table></div>
+  </section>
+  <section class="wrap">
+    <h2>Work done with spare usage</h2>
+    <div class="work"><div id="calbox"></div><dl class="tally" id="tally"></dl></div>
+    <p class="foot">Codex and Muse index old photos and videos from before Jul 28, 2026, every 3 hours. Each stops at 80% of its week or 5-hour limit. Claude never does this job. Claude reviews open work PRs when its week is about to reset. Those reviews stay on my computer.</p>
+  </section>
 </main>
+<div id="tip" role="status"></div>
 <script>
-const BURN = {
-  "Claude": "Auto job reviews open work PRs when the week is about to reset.",
-  "Codex + ChatGPT": "Video search backlog indexing (auto, stops at 80%).",
-  "Higgsfield": "B-roll, thumbnails, product shots.",
-  "ElevenLabs": "Mandarin audio notecards, Reel voiceovers.",
-  "Suno": "Video intros and background tracks.",
-  "Grok": "Content trend research.",
-  "Muse (Meta)": "Video search backlog indexing (auto, stops at 80%)."
+const USE = {
+  "Claude": "Review open PRs at work. Runs by itself near the weekly reset.",
+  "Codex + ChatGPT": "Index the video backlog (automatic). Second-opinion PR reviews, or tidy an old side project.",
+  "Muse (Meta)": "Index the video backlog (automatic). Docs and tests on low-stakes repos.",
+  "Antigravity (Google)": "Small coding jobs and quick prototypes.",
+  "Grok": "Trend research for content ideas.",
+  "Higgsfield": "B-roll, thumbnails and Reel covers. Product shots for the nails store.",
+  "ElevenLabs": "Mandarin audio notecards and Reel voiceovers.",
+  "Suno": "Intros, jingles and background tracks for videos."
 };
-const fmtLeft = ms => {
-  if (ms == null) return "reset ?";
-  if (ms <= 0) return "resetting";
-  const h = ms / 36e5;
-  if (h < 1) return Math.round(h * 60) + " min left";
-  if (h < 48) return Math.round(h) + " h left";
-  return Math.round(h / 24) + " days left";
-};
-function status(main){
-  if (!main || main.used_pct == null) return ["unk","No data"];
-  const left = 100 - main.used_pct;
-  const ms = main.resets_at ? new Date(main.resets_at) - Date.now() : null;
-  if (ms != null && ms < 36e5 * 36 && left >= 25) return ["burn","Burn now"];
-  if (left < 15) return ["low","Running low"];
-  if (ms == null) return ["unk","Reset day ?"];
-  return ["ok","On track"];
-}
-function score(main){ // higher = more usage about to be wasted
-  if (!main || main.used_pct == null) return -1;
-  const left = 100 - main.used_pct;
-  const ms = main.resets_at ? new Date(main.resets_at) - Date.now() : null;
-  if (ms == null) return left / 100;
-  const h = Math.max(ms / 36e5, 1);
-  return left * Math.min(1, 48 / h);
-}
+const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const SPAN = {"week": 7 * 864e5, "month": 30.4 * 864e5, "5 hours": 5 * 36e5};
+const short = t => t.replace(/ \(.*\)| \+.*/, "");
+const msLeft = r => r && r.resets_at ? new Date(r.resets_at) - Date.now() : null;
+const leftOf = r => r && r.used_pct != null ? Math.max(0, 100 - r.used_pct) : null;
+function span(ms){
+  if (ms == null) return "an unknown time";
+  if (ms <= 0) return "a moment";
+  const h = ms / 36e5, n = (v, w) => `${v} ${w}${v === 1 ? "" : "s"}`;
+  return h < 1 ? n(Math.max(1, Math.round(h * 60)), "minute") : h < 48 ? n(Math.round(h), "hour") : n(Math.round(h / 24), "day");
+}
+const when = ms => ms == null ? "Reset day unknown" : ms <= 0 ? "Resetting now" : "Resets in " + span(ms);
+const pctText = v => v > 0 && v < 1 ? "<1" : String(Math.round(v));
+function read(rows){
+  const main = rows.find(r => r.window !== "5 hours") || rows[0], five = rows.find(r => r.window === "5 hours" && r !== main);
+  const left = leftOf(main), ms = msLeft(main);
+  const pace = ms == null || !SPAN[main.window] ? null : Math.min(100, Math.max(0, 100 * ms / SPAN[main.window]));
+  const spare = left == null || pace == null ? null : left - pace;
+  let state = ["", "On pace"];
+  if (left == null) state = ["", "No reading"];
+  else if (left < .5) state = ["", "Empty"];
+  else if (left < 15) state = ["", "Nearly empty"];
+  else if (ms != null && ms < 36 * 36e5 && left >= 25) state = ["now", "Use it now"];
+  else if (spare != null && spare >= 25) state = ["more", "Use more"];
+  else if (spare != null && spare <= -15) state = ["", "Going fast"];
+  return {tool: main.tool, rows, main, five, left, five5: leftOf(five), ms, pace, spare, state};
+}
 
-let CAL = null, calMonth = null;
+/* One canvas per tool: a tumbler (week or month) and, if there is one, a shot glass (5 hours).
+   The surface is a row of springs. It sleeps when it is still, so an idle page uses no CPU. */
+const N = 36, glasses = [];
+class Drink {
+  constructor(level, big){ this.goal = level; this.lvl = calm ? level : 0; this.big = big; this.y = new Float32Array(N); this.v = new Float32Array(N); this.wait = 0; }
+  poke(at, f){ for (let i = 0; i < N; i++) this.v[i] += f * Math.exp(-((i / (N - 1) - at) ** 2) * 60); }
+  step(){
+    if (this.wait > 0) { this.wait--; return true; }
+    const gap = this.goal - this.lvl;
+    if (Math.abs(gap) > .05) { this.lvl += gap * .035 + Math.sign(gap) * .02; if (Math.abs(gap) > 4) this.poke(.5 + Math.sin(performance.now() / 90) * .15, .5); }
+    else this.lvl = this.goal;
+    let e = 0;
+    for (let k = 0; k < 2; k++) {
+      for (let i = 0; i < N; i++) {
+        const a = this.y[i ? i - 1 : 0], b = this.y[i < N - 1 ? i + 1 : N - 1];
+        this.v[i] = (this.v[i] + .22 * (a + b - 2 * this.y[i]) - .012 * this.y[i]) * .982;
+      }
+      for (let i = 0; i < N; i++) { this.y[i] = Math.max(-9, Math.min(9, this.y[i] + this.v[i])); e += Math.abs(this.v[i]) + Math.abs(this.y[i]) * .1; }
+    }
+    if (e < .35 && this.lvl === this.goal) { this.y.fill(0); this.v.fill(0); return false; }
+    return true;
+  }
+}
+class Glass {
+  constructor(el, d, i){
+    this.d = d; this.cv = el.querySelector("canvas"); this.cx = this.cv.getContext("2d");
+    this.main = new Drink(d.left ?? 0, true); this.five = d.five5 != null ? new Drink(d.five5, false) : null;
+    this.main.wait = i * 7; if (this.five) this.five.wait = i * 7 + 14;
+    this.awake = !calm; this.px = null;
+    el.addEventListener("pointermove", e => { const r = this.cv.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width; const dx = this.px == null ? 0 : x - this.px; this.px = x; if (Math.abs(dx) > .002) this.stir(x, Math.max(-3, Math.min(3, dx * 40))); });
+    el.addEventListener("pointerleave", () => this.px = null);
+    el.addEventListener("click", () => this.stir(.5, 6));
+    this.fit();
+  }
+  stir(x, f){ if (calm) return; this.main.poke(x, f); if (this.five) this.five.poke(x, f * .5); this.awake = true; run(); }
+  fit(){ const r = this.cv.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); this.W = r.width; this.H = r.height; this.cv.width = r.width * k; this.cv.height = r.height * k; this.cx.setTransform(k, 0, 0, k, 0, 0); this.draw(); }
+  step(){ const a = this.main.step(), b = this.five ? this.five.step() : false; this.awake = a || b; this.draw(); }
+  draw(){
+    const {cx, W, H, five} = this; cx.clearRect(0, 0, W, H);
+    const w = Math.min(92, W * (five ? .54 : .62)), h = H - 34, sw = Math.min(38, W * .24), gap = 10;
+    const x = five ? (W - w - sw - gap) / 2 : (W - w) / 2;
+    this.vessel(x, w, h, this.main, this.d.pace, this.d.state[0] === "now");
+    if (five) this.vessel(x + w + gap, sw, H * .24, five, null, false);
+  }
+  vessel(x, w, h, k, pace, hot){
+    const {cx, H} = this, floor = H, taper = w * .1, base = k.big ? 15 : 8, wall = k.big ? 4 : 3, rim = 8;
+    const flip = this.d.left != null && k.goal < .5;
+    const known = !(k.big && this.d.left == null);
+    const shape = (inset, top, bot) => { // tumbler outline, narrower at the bottom
+      const t = p => taper * p; cx.beginPath();
+      const yT = floor - h + top, yB = floor - bot, pT = top / h, pB = 1 - bot / h, r = k.big ? 9 : 5;
+      cx.moveTo(x + t(pT) + inset, yT); cx.lineTo(x + t(pB) + inset, yB - r); cx.quadraticCurveTo(x + t(pB) + inset, yB, x + t(pB) + inset + r, yB);
+      cx.lineTo(x + w - t(pB) - inset - r, yB); cx.quadraticCurveTo(x + w - t(pB) - inset, yB, x + w - t(pB) - inset, yB - r); cx.lineTo(x + w - t(pT) - inset, yT);
+    };
+    cx.save();
+    if (flip) { cx.translate(0, 2 * floor - h); cx.scale(1, -1); }
+    const room = h - base - rim, yBot = floor - base, lvl = k.lvl / 100;
+    if (lvl > 0) {
+      const m = x + w / 2, rad = Math.min(w * 1.3, m, this.W - m), g = cx.createRadialGradient(m, floor, 0, m, floor, rad); // light through the drink
+      g.addColorStop(0, hot ? `rgba(255,111,145,${.5 * lvl})` : `rgba(255,180,84,${.42 * lvl})`); g.addColorStop(1, "rgba(255,150,70,0)");
+      cx.fillStyle = g; cx.fillRect(m - rad, floor - rad, rad * 2, rad);
+      shape(wall, 1, base); cx.save(); cx.clip();
+      const top = yBot - Math.max(room * lvl, k.big ? 3 : 2), amp = k.big ? 1 : .45;
+      const at = i => top - k.y[i] * amp * Math.min(1, lvl * 5);
+      cx.beginPath(); cx.moveTo(x, floor); for (let i = 0; i < N; i++) cx.lineTo(x + w * i / (N - 1), at(i)); cx.lineTo(x + w, floor); cx.closePath();
+      const f = cx.createLinearGradient(0, yBot, 0, yBot - room);
+      (hot ? ["#ffc2cf", "#ff6f91", "#c92e5c", "#8f1b42"] : ["#ffe3a3", "#ffb040", "#ea7424", "#b8431b"]).forEach((c, i) => f.addColorStop([0, .22, .66, 1][i], c));
+      cx.fillStyle = f; cx.fill();
+      cx.beginPath(); for (let i = 0; i < N; i++) cx[i ? "lineTo" : "moveTo"](x + w * i / (N - 1), at(i) + 1); cx.strokeStyle = "rgba(255,240,214,.9)"; cx.lineWidth = k.big ? 2 : 1.5; cx.stroke();
+      cx.fillStyle = "rgba(255,255,255,.13)"; cx.fillRect(x + w * .2, top + 6, w * .1, yBot - top); // refraction
+      cx.restore();
+    }
+    shape(.75, 0, 0); cx.fillStyle = "rgba(255,226,214,.07)"; cx.fill(); cx.strokeStyle = known ? "rgba(255,232,220,.62)" : "rgba(255,232,220,.3)"; cx.lineWidth = 1.5; cx.stroke();
+    cx.beginPath(); cx.moveTo(x + w * .86, floor - h + 10); cx.lineTo(x + w * .82, floor - base - 12); cx.strokeStyle = "rgba(255,255,255,.3)"; cx.lineWidth = k.big ? 3 : 1.5; cx.lineCap = "round"; cx.stroke();
+    if (pace != null && !flip) {
+      const y = yBot - room * pace / 100, t = taper * (y - floor + h) / h;
+      cx.setLineDash([5, 4]); cx.lineCap = "butt"; cx.lineWidth = 2;
+      cx.strokeStyle = pace < k.goal ? "#5b1410" : "#fdeee2"; // dark on the drink, light on empty glass
+      cx.beginPath(); cx.moveTo(x + t + wall, y); cx.lineTo(x + w - t - wall, y); cx.stroke();
+      cx.setLineDash([]); cx.strokeStyle = "#fdeee2"; cx.beginPath(); cx.moveTo(x + t - 7, y); cx.lineTo(x + t - 1, y); cx.stroke();
+    }
+    cx.restore();
+  }
+}
+let going = false;
+function run(){ if (going) return; going = true; requestAnimationFrame(function f(){ let any = false; for (const g of glasses) if (g.awake) { g.step(); any = true; } if (any) requestAnimationFrame(f); else going = false; }); }
+
+const tip = $("tip");
+function tipOn(el, text){
+  el.addEventListener("pointermove", e => { tip.textContent = text; tip.style.opacity = 1; const r = tip.getBoundingClientRect(); tip.style.left = Math.min(innerWidth - r.width - 8, e.clientX + 14) + "px"; tip.style.top = Math.max(8, e.clientY - r.height - 12) + "px"; });
+  el.addEventListener("pointerleave", () => tip.style.opacity = 0);
+}
+
+function drawBar(list){
+  const bar = $("bar"); bar.innerHTML = "";
+  const per = innerWidth <= 560 ? 2 : innerWidth <= 1000 ? 4 : list.length;
+  bar.style.gridTemplateColumns = `repeat(${per},minmax(0,1fr))`; bar.dataset.per = per; glasses.length = 0;
+  for (let s = 0; s < list.length; s += per) {
+    const row = list.slice(s, s + per), els = row.map((d, i) => {
+      const b = document.createElement("button"); b.className = "glass"; b.type = "button"; b.style.gridColumn = i + 1; b.style.gridRow = s / per * 3 + 1;
+      b.setAttribute("aria-label", `${d.tool}: ${d.left == null ? "no reading" : pctText(d.left) + "% left"}. ${when(d.ms)}. ${d.state[1]}.`);
+      b.innerHTML = "<canvas aria-hidden='true'></canvas>"; bar.append(b); return b;
+    });
+    const shelf = document.createElement("div"); shelf.className = "shelf"; shelf.style.cssText = `grid-column:1/-1;grid-row:${s / per * 3 + 2}`; bar.append(shelf);
+    row.forEach((d, i) => {
+      const t = document.createElement("div"); t.className = "tag"; t.style.cssText = `text-align:center;grid-column:${i + 1};grid-row:${s / per * 3 + 3};padding-bottom:${s + per < list.length ? 34 : 0}px`;
+      // the number gets wider when more is left
+      t.innerHTML = `<span class="pct" style="font-stretch:${d.left == null ? 100 : Math.round(55 + d.left * .75)}%">${d.left == null ? "?" : pctText(d.left) + "<small>%</small>"}</span>
+        <span class="name">${esc(short(d.tool))}</span><span class="when">${when(d.ms)}</span>
+        ${d.five5 != null ? `<span class="short">5-hour limit: ${pctText(d.five5)}% left</span>` : ""}<span class="state ${d.state[0]}">${d.state[1]}</span>`;
+      bar.append(t);
+      const g = new Glass(els[i], d, s + i); glasses.push(g);
+      const tr = document.querySelector(`[data-tool="${CSS.escape(d.tool)}"]`);
+      for (const [ev, on] of [["pointerenter", 1], ["focus", 1], ["pointerleave", 0], ["blur", 0]]) els[i].addEventListener(ev, () => tr && tr.classList.toggle("on", !!on));
+      tipOn(els[i], `${d.tool}\n${d.left == null ? "No reading" : pctText(d.left) + "% left"}${d.pace == null ? "" : `\nEven pace: ${Math.round(d.pace)}%`}${d.main.detail ? "\n" + d.main.detail : ""}`);
+    });
+  }
+  run();
+}
+
+function accounts(list){
+  $("accts").innerHTML = list.map(d => {
+    const errs = d.rows.filter(r => r.error).map(r => `<span class="err">${esc(r.error)}</span>`).join("");
+    const date = d.main.resets_at ? new Date(d.main.resets_at).toLocaleDateString("en-US", {month: "short", day: "numeric"}) : "Unknown";
+    return `<tr data-tool="${esc(d.tool)}"><td>${esc(d.tool)}</td><td>${esc(d.main.plan || "Unknown")}</td>
+      <td>${d.left == null ? esc(errs ? "" : d.main.note || "No reading") : pctText(d.left) + `% of the ${esc(d.main.window)}`}${d.main.detail ? `<span class="sub">${esc(d.main.detail)}</span>` : ""}${errs}</td>
+      <td class="nw">${date}</td><td>${esc(USE[d.tool] || "")}</td></tr>`;
+  }).join("");
+}
+
+function lead(list){
+  const pick = list.filter(d => d.spare != null && d.left >= 25 && d.spare > 0).sort((a, b) => b.spare - a.spare)[0];
+  $("lead").textContent = pick ? `${short(pick.tool)} still has ${pctText(pick.left)}% left and ${span(pick.ms)} to use it.` : "Nothing is going to waste right now.";
+}
+
+let CAL, month;
+const KINDS = [["codex", "Codex indexing", "items indexed by Codex"], ["muse", "Muse indexing", "items indexed by Muse"], ["claude", "Claude PR reviews", "PRs reviewed by Claude"]];
 function drawCal(){
-  const box = document.getElementById("calbox"), {per, first, last, resets} = CAL;
-  const y = calMonth.getFullYear(), m = calMonth.getMonth();
-  const name = calMonth.toLocaleString("en-US", {month: "long", year: "numeric"});
-  const start = (new Date(y, m, 1).getDay() + 6) % 7, dim = new Date(y, m + 1, 0).getDate();
-  const pad = n => String(n).padStart(2, "0"), today = new Date();
-  const tkey = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
-  let cells = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d => `<div class="dow">${d}</div>`).join("");
-  for (let i = 0; i < start; i++) cells += `<div class="cell out"></div>`;
-  let tc = 0, tm = 0, tr = 0;
+  const {per, first, last, resets, max} = CAL, y = month.getFullYear(), m = month.getMonth(), p2 = n => String(n).padStart(2, "0");
+  const start = (new Date(y, m, 1).getDay() + 6) % 7, dim = new Date(y, m + 1, 0).getDate(), now = new Date().toLocaleDateString("en-CA");
+  const ym = d => d.getFullYear() * 12 + d.getMonth(), sum = {codex: 0, muse: 0, claude: 0};
+  let cells = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map(d => `<div class="dow">${d}</div>`).join("") + `<div class="cell out"></div>`.repeat(start);
+  const tips = {};
   for (let d = 1; d <= dim; d++) {
-    const k = `${y}-${pad(m + 1)}-${pad(d)}`, e = per[k] || {};
-    const c = e.codex || 0, mu = e.muse || 0, r = e.pr || 0; tc += c; tm += mu; tr += r;
-    const ev = (n, col, l) => n ? `<div class="ev"><i style="background:${col}"></i>${n}<span> ${l}</span></div>` : "";
-    const rs = (resets[k] || []).map(t => `<div class="rs">${esc(t)} resets</div>`).join("");
-    cells += `<div class="cell${k === tkey ? " today" : ""}" title="${k}: ${c} Codex, ${mu} Muse, ${r} PR reviews">
-      <div class="dn">${d}</div>${ev(c, "var(--accent)", "Codex")}${ev(mu, "var(--burn)", "Muse")}${ev(r, "var(--ok)", "PR rev")}${rs}</div>`;
+    const k = `${y}-${p2(m + 1)}-${p2(d)}`, e = per[k] || {};
+    const bars = KINDS.filter(([id]) => e[id]).map(([id]) => { sum[id] += e[id]; return `<div class="ev"><span>${e[id]}</span><i style="background:var(--${id});width:${Math.max(4, 100 * e[id] / max)}%"></i></div>`; }).join("");
+    const rs = (resets[k] || []).map(t => `<div class="rs">${esc(t).replace("Antig", "Anti&shy;g").replace("nLabs", "n&shy;Labs")} resets</div>`).join("");
+    tips[k] = [new Date(y, m, d).toLocaleDateString("en-US", {weekday: "long", month: "short", day: "numeric"}), ...KINDS.filter(([id]) => e[id]).map(([id, , w]) => `${e[id]} ${w}`), ...(resets[k] || []).map(t => t + " resets")].join("\n");
+    cells += `<div class="cell${k === now ? " today" : ""}" data-k="${k}"><div class="dn">${d}</div>${bars}${rs}</div>`;
   }
-  const ym = y * 12 + m, fy = first.getFullYear() * 12 + first.getMonth(), ly = last.getFullYear() * 12 + last.getMonth();
-  box.innerHTML = `<div class="cal-head"><button id="calprev" ${ym <= fy ? "disabled" : ""}>&larr;</button><b>${name}</b>
-    <button id="calnext" ${ym >= ly ? "disabled" : ""}>&rarr;</button></div><div class="cal">${cells}</div>
-    <div class="cal-sum">This month: ${tc.toLocaleString()} items indexed by Codex, ${tm.toLocaleString()} by Muse, ${tr} PR reviews by Claude.</div>
-    <div class="key"><i style="background:var(--accent)"></i>Codex indexing<i style="background:var(--burn)"></i>Muse indexing<i style="background:var(--ok)"></i>Claude PR reviews</div>`;
-  document.getElementById("calprev").onclick = () => { calMonth = new Date(y, m - 1, 1); drawCal(); };
-  document.getElementById("calnext").onclick = () => { calMonth = new Date(y, m + 1, 1); drawCal(); };
+  $("calbox").innerHTML = `<div class="cal-head"><button type="button" id="prev" aria-label="Previous month" ${ym(month) <= ym(first) ? "disabled" : ""}>&lsaquo;</button><b>${month.toLocaleString("en-US", {month: "long", year: "numeric"})}</b><button type="button" id="next" aria-label="Next month" ${ym(month) >= ym(last) ? "disabled" : ""}>&rsaquo;</button></div>
+    <div class="cal">${cells}</div><div class="legend">${KINDS.map(([id, l]) => `<span><i style="background:var(--${id})"></i>${l}: ${sum[id].toLocaleString()} this month</span>`).join("")}</div>`;
+  $("prev").onclick = () => { month = new Date(y, m - 1, 1); drawCal(); }; $("next").onclick = () => { month = new Date(y, m + 1, 1); drawCal(); };
+  document.querySelectorAll(".cell[data-k]").forEach(c => tipOn(c, tips[c.dataset.k]));
 }
-function buildCal(d){
-  const per = {}, add = (k, t, n) => ((per[k] ||= {})[t] = (per[k][t] || 0) + n);
-  for (const r of (d.indexing && d.indexing.days) || []) add(r.day, r.tool, r.n);
-  for (const r of d.pr_reviews || []) add(r.day, "pr", r.n);
-  const resets = {};
-  for (const t of d.tools) if (t.resets_at && t.window === "week") {
-    const x = new Date(t.resets_at), k = x.toLocaleDateString("en-CA");
-    (resets[k] ||= []).push(t.tool.split(" ")[0]);
-  }
-  const keys = Object.keys(per).sort(), now = new Date();
-  const first = keys.length ? new Date(keys[0] + "T12:00") : now;
-  const last = new Date(Math.max(now, ...Object.keys(resets).map(k => new Date(k + "T12:00"))));
-  CAL = {per, first, last, resets};
-  calMonth = new Date(now.getFullYear(), now.getMonth(), 1);
-  drawCal();
+function work(d){
+  const per = {}, add = (k, t, n) => ((per[k] ||= {})[t] = (per[k][t] || 0) + n), x = d.indexing || {};
+  for (const r of x.days || []) add(r.day, r.tool, r.n);
+  for (const r of d.pr_reviews || []) add(r.day, "claude", r.n);
+  const resets = {}; for (const t of d.tools) if (t.resets_at && t.window !== "5 hours") (resets[new Date(t.resets_at).toLocaleDateString("en-CA")] ||= []).push(short(t.tool));
+  const now = new Date(), keys = Object.keys(per).sort();
+  CAL = {per, resets, first: keys.length ? new Date(keys[0] + "T12:00") : now, last: new Date(Math.max(now, ...Object.keys(resets).map(k => new Date(k + "T12:00")))),
+    max: Math.max(1, ...Object.values(per).flatMap(e => Object.values(e)))};
+  month = new Date(now.getFullYear(), now.getMonth(), 1); drawCal();
+  const b = x.by_tool || {}, n = k => b[k] || 0, f = v => v.toLocaleString();
+  const row = (l, v, s) => `<div><dt>${l}</dt><dd>${f(v)}<span>${s}</span></dd></div>`;
+  const cx = n("codex_image") + n("codex_movie"), mu = n("muse_image") + n("muse_movie");
+  $("tally").innerHTML = x.by_tool ? row("Indexed on subscriptions", cx + mu, `of ${f(x.library_indexed)} in the search index`) + row("By Codex", cx, `${f(n("codex_image"))} photos, ${f(n("codex_movie"))} videos`)
+    + row("By Muse", mu, `${f(n("muse_image"))} photos, ${f(n("muse_movie"))} videos`) + row("PRs reviewed by Claude", (d.pr_reviews || []).reduce((a, r) => a + r.n, 0), "since Nov 13, 2026") : `<dt>${esc(x.error || "No indexing data.")}</dt>`;
 }
-fetch("usage.json", {cache: "no-store"}).then(r => r.json()).then(d => {
-  const when = new Date(d.generated_at);
-  document.getElementById("stamp").textContent =
-    "Updated " + when.toLocaleString() + ". Sorted by how much usage is about to go to waste.";
-  try { buildCal(d); } catch (e) { document.getElementById("calbox").innerHTML = `<div class="note">Calendar could not load.</div>`; }
-  const groups = {};
-  for (const t of d.tools) (groups[t.tool] ||= []).push(t);
-  const cards = Object.entries(groups).map(([tool, rows]) => {
-    const main = rows.find(r => r.window !== "5 hours") || rows[0];
-    return {tool, rows, main, s: score(main)};
-  }).sort((a, b) => b.s - a.s);
-  document.getElementById("accts").innerHTML = `<table class="acct"><tr><th>Tool</th><th>Account type</th><th>Next reset</th></tr>` +
-    cards.map(({tool, main}) => `<tr><td>${esc(tool)}</td><td>${esc(main.plan || "Unknown")}</td><td>${main.resets_at
-      ? new Date(main.resets_at).toLocaleDateString("en-US", {month: "short", day: "numeric"}) : "Unknown"}</td></tr>`).join("") + `</table>`;
-  document.getElementById("list").innerHTML = cards.map(({tool, rows, main}) => {
-    const [cls, label] = status(main);
-    const lines = rows.filter(r => r.used_pct != null).map(r => {
-      const ms = r.resets_at ? new Date(r.resets_at) - Date.now() : null;
-      const left = Math.max(0, 100 - r.used_pct);
-      return `<div class="row"><span class="lbl">${esc(r.window)}</span>
-        <div class="bar ${r === main && cls === "burn" ? "burn" : ""}" title="${r.used_pct}% used"><i style="width:${Math.min(100, r.used_pct)}%"></i></div>
-        <span class="when">${Math.round(left)}% left · ${fmtLeft(ms)}</span></div>`;
-    }).join("");
-    const errs = rows.filter(r => r.error).map(r => `<div class="err">${esc(r.error)}</div>`).join("");
-    const notes = [...new Set(rows.map(r => r.detail).filter(Boolean))].map(n => `<div class="note">${esc(n)}</div>`).join("");
-    const extra = !lines && !errs ? `<div class="note">${esc(main.note || "No data yet.")}</div>` : "";
-    const idea = BURN[tool] ? `<div class="burnidea"><b>Burn it on:</b> ${esc(BURN[tool])}</div>` : "";
-    return `<div class="card"><div class="top"><span class="name">${esc(tool)}<span class="plan">${esc(main.plan)}</span></span>
-      <span class="tag ${cls}">${label}</span></div>${lines}${notes}${errs}${extra}${idea}</div>`;
-  }).join("");
-  const x = d.indexing, box = document.getElementById("idx");
-  if (!x || x.error) { box.innerHTML = `<div class="note">${esc(x ? x.error : "No indexing data.")}</div>`; return; }
-  const b = x.by_tool, n = k => b[k] || 0;
-  const tot = n("codex_image") + n("codex_movie") + n("muse_image") + n("muse_movie");
-  const stat = (v, l) => `<div class="stat"><b>${v.toLocaleString()}</b><span>${l}</span></div>`;
-  const dayKeys = [];
-  for (let i = 13; i >= 0; i--) dayKeys.push(new Date(Date.now() - i * 864e5).toISOString().slice(0, 10));
-  const per = {}; for (const r of x.days) (per[r.day] ||= {})[r.tool] = r.n;
-  const max = Math.max(1, ...dayKeys.map(k => (per[k]?.codex || 0) + (per[k]?.muse || 0)));
-  const bars = dayKeys.map(k => {
-    const c = per[k]?.codex || 0, m = per[k]?.muse || 0;
-    return `<div class="day" title="${k}: ${c} Codex, ${m} Muse"><i class="codex" style="height:${c / max * 100}px"></i><i class="muse" style="height:${m / max * 100}px"></i></div>`;
-  }).join("");
-  const lbls = dayKeys.map((k, i) => `<span>${i % 2 ? "" : k.slice(8)}</span>`).join("");
-  box.innerHTML = `<div class="stats">${stat(tot, "done for free on subscriptions")}
-    ${stat(n("codex_image") + n("codex_movie"), `Codex (${n("codex_image")} photos, ${n("codex_movie")} videos)`)}
-    ${stat(n("muse_image") + n("muse_movie"), `Muse (${n("muse_image")} photos, ${n("muse_movie")} videos)`)}
-    ${stat(x.library_indexed, "items in the search index")}</div>
-    <div class="days">${bars}</div><div class="dlbl">${lbls}</div>
-    <div class="key">Items per day, last 14 days (day of month):<i style="background:var(--accent)"></i>Codex<i style="background:var(--burn)"></i>Muse</div>
-    <div class="note">Old photos and videos from before Jul 28, 2026. Runs every 3 hours. Each tool stops at 80% of its week or 5-hour window. Claude is never used.</div>`;
-}).catch(() => { document.getElementById("stamp").textContent = "Could not load usage.json."; });
+
+fetch("usage.json", {cache: "no-store"}).then(r => r.json()).then(async d => {
+  $("stamp").textContent = "Updated " + new Date(d.generated_at).toLocaleString("en-US", {dateStyle: "medium", timeStyle: "short"}) + ". Next to reset comes first.";
+  const groups = {}; for (const t of d.tools) (groups[t.tool] ||= []).push(t);
+  const list = Object.values(groups).map(read).sort((a, b) => (a.ms ?? Infinity) - (b.ms ?? Infinity));
+  lead(list); accounts(list);
+  drawBar(list);
+  try { work(d); } catch (e) { $("calbox").textContent = "The calendar could not load."; }
+  let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => {
+    const per = innerWidth <= 560 ? 2 : innerWidth <= 1000 ? 4 : list.length;
+    if (per !== +$("bar").dataset.per) drawBar(list); else glasses.forEach(g => g.fit()); }, 120); });
+}).catch(() => { $("stamp").textContent = "Could not load the usage numbers. Reload the page to try again."; });
 </script>
 </body>
 </html>
