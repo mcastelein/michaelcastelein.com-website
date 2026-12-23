@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:34:25+00:00",
+  "generated_at": "2026-12-23T01:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 7.0,
-      "resets_at": "2026-12-23T01:30:00+00:00"
+      "used_pct": 0.0,
+      "resets_at": "2026-12-23T06:30:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 49.0,
+      "used_pct": 53.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-22T20:48:39+00:00",
+      "as_of": "2026-12-22T23:52:58+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,28 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 47.0,
-      "resets_at": "2026-12-22T22:38:01+00:00",
-      "as_of": "2026-12-22T20:48:39+00:00",
+      "used_pct": 21.0,
+      "resets_at": "2026-12-23T04:00:58+00:00",
+      "as_of": "2026-12-22T23:52:58+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "",
+      "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "used_pct": 58.0,
+      "resets_at": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 27.0,
+      "resets_at": "2026-12-23T04:34:46+00:00"
     },
     {
       "tool": "Antigravity (Google)",
@@ -101,10 +111,10 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1672,
-      "codex_movie": 1167,
-      "muse_image": 374,
-      "muse_movie": 220
+      "codex_image": 1683,
+      "codex_movie": 1185,
+      "muse_image": 380,
+      "muse_movie": 224
     },
     "days": [
       {
@@ -275,15 +285,15 @@
       {
         "day": "2026-12-22",
         "tool": "codex",
-        "n": 243
+        "n": 272
       },
       {
         "day": "2026-12-22",
         "tool": "muse",
-        "n": 19
+        "n": 29
       }
     ],
-    "library_indexed": 4850
+    "library_indexed": 4889
   },
   "pr_reviews": [
     {
