@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:35:31+00:00",
+  "generated_at": "2026-12-23T13:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 1.0,
-      "resets_at": "2026-12-23T11:50:00+00:00"
+      "used_pct": 4.0,
+      "resets_at": "2026-12-23T16:50:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 58.0,
+      "used_pct": 66.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-23T05:45:00+00:00",
+      "as_of": "2026-12-23T12:33:03+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,28 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 11.0,
-      "resets_at": "2026-12-23T10:37:59+00:00",
-      "as_of": "2026-12-23T05:45:00+00:00",
+      "used_pct": 45.0,
+      "resets_at": "2026-12-23T15:41:13+00:00",
+      "as_of": "2026-12-23T12:33:03+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "",
+      "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "used_pct": 68.0,
+      "resets_at": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 28.0,
+      "resets_at": "2026-12-23T15:36:06+00:00"
     },
     {
       "tool": "Antigravity (Google)",
@@ -63,7 +73,7 @@
       "plan": "Premium",
       "window": "week",
       "source": "live",
-      "used_pct": 98.5,
+      "used_pct": 99.2,
       "resets_at": "2026-12-23T16:40:33Z"
     },
     {
@@ -92,18 +102,18 @@
       "window": "month",
       "source": "live",
       "plan": "Starter",
-      "used_pct": 1.8,
-      "detail": "1,656 of 90,000 characters",
+      "used_pct": 2.1,
+      "detail": "1,880 of 90,000 characters",
       "resets_at": "2026-12-30T08:39:28+00:00"
     }
   ],
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1714,
-      "codex_movie": 1207,
-      "muse_image": 380,
-      "muse_movie": 224
+      "codex_image": 1726,
+      "codex_movie": 1248,
+      "muse_image": 386,
+      "muse_movie": 228
     },
     "days": [
       {
@@ -284,10 +294,15 @@
       {
         "day": "2026-12-23",
         "tool": "codex",
-        "n": 53
+        "n": 106
+      },
+      {
+        "day": "2026-12-23",
+        "tool": "muse",
+        "n": 10
       }
     ],
-    "library_indexed": 8862
+    "library_indexed": 10933
   },
   "pr_reviews": [
     {
