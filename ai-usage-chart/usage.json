@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:34:24+00:00",
+  "generated_at": "2026-12-23T10:35:31+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 26.0,
+      "used_pct": 27.0,
       "resets_at": "2026-12-26T00:00:00+00:00"
     },
     {
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 4.0,
-      "resets_at": "2026-12-23T06:30:00+00:00"
+      "used_pct": 1.0,
+      "resets_at": "2026-12-23T11:50:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 55.0,
+      "used_pct": 58.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-23T02:44:54+00:00",
+      "as_of": "2026-12-23T05:45:00+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,37 +36,26 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-23T09:00:58+00:00",
-      "as_of": "2026-12-23T02:44:54+00:00",
+      "used_pct": 11.0,
+      "resets_at": "2026-12-23T10:37:59+00:00",
+      "as_of": "2026-12-23T05:45:00+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 58.0,
-      "resets_at": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 27.0,
-      "resets_at": "2026-12-23T04:34:46+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "Antigravity (Google)",
       "plan": "Google AI Plus",
       "source": "live",
-      "id": "antigravity-gemini-weekly",
+      "id": "antigravity",
       "window": "week",
-      "used_pct": 100,
-      "resets_at": "2026-12-24T01:51:48Z"
+      "error": "agy usage failed (ValueError)"
     },
     {
       "tool": "Grok",
@@ -112,7 +101,7 @@
     "library": "michael",
     "by_tool": {
       "codex_image": 1714,
-      "codex_movie": 1193,
+      "codex_movie": 1207,
       "muse_image": 380,
       "muse_movie": 224
     },
@@ -295,10 +284,10 @@
       {
         "day": "2026-12-23",
         "tool": "codex",
-        "n": 39
+        "n": 53
       }
     ],
-    "library_indexed": 4928
+    "library_indexed": 8862
   },
   "pr_reviews": [
     {
