@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:34:25+00:00",
+  "generated_at": "2026-12-23T04:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 25.0,
+      "used_pct": 26.0,
       "resets_at": "2026-12-26T00:00:00+00:00"
     },
     {
@@ -16,7 +16,7 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
+      "used_pct": 4.0,
       "resets_at": "2026-12-23T06:30:00+00:00"
     },
     {
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 53.0,
+      "used_pct": 55.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-22T23:52:58+00:00",
+      "as_of": "2026-12-23T02:44:54+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 21.0,
-      "resets_at": "2026-12-23T04:00:58+00:00",
-      "as_of": "2026-12-22T23:52:58+00:00",
+      "used_pct": 0.0,
+      "resets_at": "2026-12-23T09:00:58+00:00",
+      "as_of": "2026-12-23T02:44:54+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -111,8 +111,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1683,
-      "codex_movie": 1185,
+      "codex_image": 1714,
+      "codex_movie": 1193,
       "muse_image": 380,
       "muse_movie": 224
     },
@@ -291,9 +291,14 @@
         "day": "2026-12-22",
         "tool": "muse",
         "n": 29
+      },
+      {
+        "day": "2026-12-23",
+        "tool": "codex",
+        "n": 39
       }
     ],
-    "library_indexed": 4889
+    "library_indexed": 4928
   },
   "pr_reviews": [
     {
