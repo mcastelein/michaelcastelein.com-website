@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:34:25+00:00",
+  "generated_at": "2026-12-24T16:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,7 +16,7 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 1.0,
+      "used_pct": 6.0,
       "resets_at": "2026-12-24T17:50:00+00:00"
     },
     {
@@ -47,7 +47,7 @@
       "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "used_pct": 83.0,
+      "used_pct": 84.0,
       "resets_at": "2026-12-28T00:00:00+00:00"
     },
     {
@@ -57,7 +57,7 @@
       "source": "live",
       "window": "5 hours",
       "used_pct": 3.0,
-      "resets_at": "2026-12-24T13:34:32+00:00"
+      "resets_at": "2026-12-24T19:34:27+00:00"
     },
     {
       "tool": "Antigravity (Google)",
@@ -74,7 +74,7 @@
       "plan": "Premium",
       "window": "week",
       "source": "live",
-      "used_pct": 2.5,
+      "used_pct": 2.7,
       "resets_at": "2026-12-30T16:40:33Z"
     },
     {
