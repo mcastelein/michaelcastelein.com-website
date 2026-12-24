@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:34:25+00:00",
+  "generated_at": "2026-12-24T19:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 48.0,
+      "used_pct": 51.0,
       "resets_at": "2026-12-26T00:00:00+00:00"
     },
     {
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 6.0,
-      "resets_at": "2026-12-24T17:50:00+00:00"
+      "used_pct": 7.0,
+      "resets_at": "2026-12-24T22:50:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -37,27 +37,17 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-24T17:31:03+00:00",
+      "resets_at": "2026-12-24T22:31:03+00:00",
       "as_of": "2026-12-24T12:30:56+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 84.0,
-      "resets_at": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-24T19:34:27+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "Antigravity (Google)",
@@ -66,7 +56,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2026-12-31T01:51:48Z"
+      "resets_at": "2026-12-31T19:34:30Z"
     },
     {
       "tool": "Grok",
@@ -90,12 +80,10 @@
     {
       "tool": "Suno",
       "id": "suno",
-      "plan": "Pro",
+      "plan": "",
       "window": "month",
       "source": "live",
-      "used_pct": 0.8,
-      "detail": "2,480 of 2,500 song credits left. 300 visual credits and 18 downloads left.",
-      "resets_at": "2027-01-15T17:26:59Z"
+      "error": "suno read failed (HTTPError). Fix: claude mcp login suno"
     },
     {
       "tool": "ElevenLabs",
