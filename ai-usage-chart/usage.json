@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:34:24+00:00",
+  "generated_at": "2026-12-24T07:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 31.0,
+      "used_pct": 46.0,
       "resets_at": "2026-12-26T00:00:00+00:00"
     },
     {
@@ -16,7 +16,7 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 2.0,
+      "used_pct": 93.0,
       "resets_at": "2026-12-24T07:50:00+00:00"
     },
     {
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 78.0,
+      "used_pct": 80.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-24T02:49:41+00:00",
+      "as_of": "2026-12-24T05:51:57+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,28 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 26.0,
-      "resets_at": "2026-12-24T06:49:34+00:00",
-      "as_of": "2026-12-24T02:49:41+00:00",
+      "used_pct": 0.0,
+      "resets_at": "2026-12-24T11:49:34+00:00",
+      "as_of": "2026-12-24T05:51:57+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 77.0,
-      "resets_at": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 22.0,
-      "resets_at": "2026-12-24T06:38:45+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "Antigravity (Google)",
@@ -111,10 +101,10 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1857,
-      "codex_movie": 1289,
+      "codex_image": 1869,
+      "codex_movie": 1297,
       "muse_image": 404,
-      "muse_movie": 228
+      "muse_movie": 231
     },
     "days": [
       {
@@ -305,15 +295,15 @@
       {
         "day": "2026-12-24",
         "tool": "codex",
-        "n": 58
+        "n": 78
       },
       {
         "day": "2026-12-24",
         "tool": "muse",
-        "n": 18
+        "n": 21
       }
     ],
-    "library_indexed": 11123
+    "library_indexed": 11155
   },
   "pr_reviews": [
     {
