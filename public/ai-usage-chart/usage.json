@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:34:24+00:00",
+  "generated_at": "2026-12-25T13:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -17,7 +17,7 @@
       "id": "claude-5h",
       "window": "5 hours",
       "used_pct": 2.0,
-      "resets_at": "2026-12-25T12:00:00+00:00"
+      "resets_at": "2026-12-25T17:00:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -27,7 +27,7 @@
       "window": "week",
       "used_pct": 81.0,
       "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-24T12:30:56+00:00",
+      "as_of": "2026-12-25T12:29:17+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -37,27 +37,17 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-25T13:31:03+00:00",
-      "as_of": "2026-12-24T12:30:56+00:00",
+      "resets_at": "2026-12-25T17:29:21+00:00",
+      "as_of": "2026-12-25T12:29:17+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 88.0,
-      "resets_at": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-25T13:34:25+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "Antigravity (Google)",
@@ -66,7 +56,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2027-01-01T10:34:30Z"
+      "resets_at": "2027-01-01T13:34:29Z"
     },
     {
       "tool": "Grok",
@@ -74,7 +64,7 @@
       "plan": "Premium",
       "window": "week",
       "source": "live",
-      "used_pct": 7.8,
+      "used_pct": 8.4,
       "resets_at": "2026-12-30T16:40:33Z"
     },
     {
@@ -101,8 +91,8 @@
       "window": "month",
       "source": "live",
       "plan": "Starter",
-      "used_pct": 2.3,
-      "detail": "2,074 of 90,000 characters",
+      "used_pct": 2.6,
+      "detail": "2,320 of 90,000 characters",
       "resets_at": "2026-12-30T08:39:28+00:00"
     }
   ],
