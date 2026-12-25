@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:34:24+00:00",
+  "generated_at": "2026-12-25T01:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 14.0,
-      "resets_at": "2026-12-24T22:50:00+00:00"
+      "used_pct": 0.0,
+      "resets_at": null
     },
     {
       "tool": "Codex + ChatGPT",
@@ -66,7 +66,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2026-12-31T22:34:28Z"
+      "resets_at": "2027-01-01T01:34:30Z"
     },
     {
       "tool": "Grok",
@@ -74,7 +74,7 @@
       "plan": "Premium",
       "window": "week",
       "source": "live",
-      "used_pct": 3.1,
+      "used_pct": 7.8,
       "resets_at": "2026-12-30T16:40:33Z"
     },
     {
