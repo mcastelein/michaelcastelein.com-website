@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:34:25+00:00",
+  "generated_at": "2026-12-26T04:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 6.0,
-      "resets_at": "2026-12-26T03:10:00+00:00"
+      "used_pct": 0.0,
+      "resets_at": null
     },
     {
       "tool": "Codex + ChatGPT",
@@ -37,7 +37,7 @@
       "id": "codex-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-26T03:29:21+00:00",
+      "resets_at": "2026-12-26T08:29:21+00:00",
       "as_of": "2026-12-25T12:29:17+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
@@ -47,7 +47,7 @@
       "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "used_pct": 90.0,
+      "used_pct": 91.0,
       "resets_at": "2026-12-28T00:00:00+00:00"
     },
     {
@@ -57,7 +57,7 @@
       "source": "live",
       "window": "5 hours",
       "used_pct": 3.0,
-      "resets_at": "2026-12-26T01:34:31+00:00"
+      "resets_at": "2026-12-26T07:34:27+00:00"
     },
     {
       "tool": "Antigravity (Google)",
@@ -66,7 +66,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2027-01-02T01:34:28Z"
+      "resets_at": "2027-01-02T04:34:31Z"
     },
     {
       "tool": "Grok",
