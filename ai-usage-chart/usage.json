@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:34:24+00:00",
+  "generated_at": "2026-12-27T07:34:25+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 1.0,
+      "used_pct": 2.0,
       "resets_at": "2027-01-02T00:00:00+00:00"
     },
     {
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 2.0,
-      "resets_at": "2026-12-27T05:00:00+00:00"
+      "used_pct": 1.0,
+      "resets_at": "2026-12-27T10:00:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 81.0,
-      "resets_at": "2026-12-27T05:22:09+00:00",
-      "as_of": "2026-12-25T12:29:17+00:00",
+      "used_pct": 2.0,
+      "resets_at": "2027-01-03T03:40:52+00:00",
+      "as_of": "2026-12-27T05:47:03+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,28 +36,18 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 0.0,
-      "resets_at": "2026-12-27T09:29:21+00:00",
-      "as_of": "2026-12-25T12:29:17+00:00",
+      "used_pct": 14.0,
+      "resets_at": "2026-12-27T08:40:52+00:00",
+      "as_of": "2026-12-27T05:47:03+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "Everyday Usage",
+      "plan": "",
       "source": "live",
       "window": "week",
-      "used_pct": 94.0,
-      "resets_at": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "tool": "Muse (Meta)",
-      "id": "muse-5h",
-      "plan": "Everyday Usage",
-      "source": "live",
-      "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-27T07:34:27+00:00"
+      "note": "No usage reported yet this window. Shows after the first Muse prompt."
     },
     {
       "tool": "Antigravity (Google)",
@@ -66,7 +56,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2027-01-03T04:34:29Z"
+      "resets_at": "2027-01-03T07:34:32Z"
     },
     {
       "tool": "Grok",
@@ -109,8 +99,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1869,
-      "codex_movie": 1297,
+      "codex_image": 1900,
+      "codex_movie": 1304,
       "muse_image": 404,
       "muse_movie": 231
     },
@@ -309,9 +299,14 @@
         "day": "2026-12-24",
         "tool": "muse",
         "n": 21
+      },
+      {
+        "day": "2026-12-27",
+        "tool": "codex",
+        "n": 38
       }
     ],
-    "library_indexed": 11207
+    "library_indexed": 11246
   },
   "pr_reviews": [
     {
