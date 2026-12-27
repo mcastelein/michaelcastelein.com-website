@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:34:25+00:00",
+  "generated_at": "2026-12-27T10:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 1.0,
-      "resets_at": "2026-12-27T10:00:00+00:00"
+      "used_pct": 0.0,
+      "resets_at": "2026-12-27T15:30:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 2.0,
+      "used_pct": 4.0,
       "resets_at": "2027-01-03T03:40:52+00:00",
-      "as_of": "2026-12-27T05:47:03+00:00",
+      "as_of": "2026-12-27T08:45:36+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,28 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 14.0,
-      "resets_at": "2026-12-27T08:40:52+00:00",
-      "as_of": "2026-12-27T05:47:03+00:00",
+      "used_pct": 7.0,
+      "resets_at": "2026-12-27T13:41:29+00:00",
+      "as_of": "2026-12-27T08:45:36+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "",
+      "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "used_pct": 95.0,
+      "resets_at": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 3.0,
+      "resets_at": "2026-12-27T13:34:31+00:00"
     },
     {
       "tool": "Antigravity (Google)",
@@ -56,7 +66,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2027-01-03T07:34:32Z"
+      "resets_at": "2027-01-03T10:34:29Z"
     },
     {
       "tool": "Grok",
@@ -99,8 +109,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1900,
-      "codex_movie": 1304,
+      "codex_image": 1929,
+      "codex_movie": 1313,
       "muse_image": 404,
       "muse_movie": 231
     },
@@ -303,10 +313,10 @@
       {
         "day": "2026-12-27",
         "tool": "codex",
-        "n": 38
+        "n": 76
       }
     ],
-    "library_indexed": 11246
+    "library_indexed": 11284
   },
   "pr_reviews": [
     {
