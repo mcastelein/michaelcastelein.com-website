@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:34:24+00:00",
+  "generated_at": "2026-12-27T13:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 4.0,
-      "resets_at": "2027-01-03T03:40:52+00:00",
-      "as_of": "2026-12-27T08:45:36+00:00",
+      "used_pct": 6.0,
+      "resets_at": "2027-01-03T03:40:53+00:00",
+      "as_of": "2026-12-27T11:47:07+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 7.0,
+      "used_pct": 20.0,
       "resets_at": "2026-12-27T13:41:29+00:00",
-      "as_of": "2026-12-27T08:45:36+00:00",
+      "as_of": "2026-12-27T11:47:07+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -66,7 +66,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2027-01-03T10:34:29Z"
+      "resets_at": "2027-01-03T13:34:29Z"
     },
     {
       "tool": "Grok",
@@ -74,7 +74,7 @@
       "plan": "Premium",
       "window": "week",
       "source": "live",
-      "used_pct": 16.1,
+      "used_pct": 16.8,
       "resets_at": "2026-12-30T16:40:33Z"
     },
     {
@@ -101,16 +101,16 @@
       "window": "month",
       "source": "live",
       "plan": "Starter",
-      "used_pct": 2.9,
-      "detail": "2,585 of 90,000 characters",
+      "used_pct": 3.4,
+      "detail": "3,089 of 90,000 characters",
       "resets_at": "2026-12-30T08:39:28+00:00"
     }
   ],
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1929,
-      "codex_movie": 1313,
+      "codex_image": 1960,
+      "codex_movie": 1320,
       "muse_image": 404,
       "muse_movie": 231
     },
@@ -313,10 +313,10 @@
       {
         "day": "2026-12-27",
         "tool": "codex",
-        "n": 76
+        "n": 114
       }
     ],
-    "library_indexed": 11284
+    "library_indexed": 11322
   },
   "pr_reviews": [
     {
