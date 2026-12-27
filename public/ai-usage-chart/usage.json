@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:34:24+00:00",
+  "generated_at": "2026-12-27T16:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -17,7 +17,7 @@
       "id": "claude-5h",
       "window": "5 hours",
       "used_pct": 0.0,
-      "resets_at": "2026-12-27T15:30:00+00:00"
+      "resets_at": null
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 6.0,
-      "resets_at": "2027-01-03T03:40:53+00:00",
-      "as_of": "2026-12-27T11:47:07+00:00",
+      "used_pct": 8.0,
+      "resets_at": "2027-01-03T03:40:52+00:00",
+      "as_of": "2026-12-27T14:50:37+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,9 +36,9 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 20.0,
-      "resets_at": "2026-12-27T13:41:29+00:00",
-      "as_of": "2026-12-27T11:47:07+00:00",
+      "used_pct": 12.0,
+      "resets_at": "2026-12-27T19:41:12+00:00",
+      "as_of": "2026-12-27T14:50:37+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -47,7 +47,7 @@
       "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "used_pct": 95.0,
+      "used_pct": 96.0,
       "resets_at": "2026-12-28T00:00:00+00:00"
     },
     {
@@ -57,7 +57,7 @@
       "source": "live",
       "window": "5 hours",
       "used_pct": 3.0,
-      "resets_at": "2026-12-27T13:34:31+00:00"
+      "resets_at": "2026-12-27T19:34:25+00:00"
     },
     {
       "tool": "Antigravity (Google)",
@@ -66,7 +66,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2027-01-03T13:34:29Z"
+      "resets_at": "2027-01-03T16:34:28Z"
     },
     {
       "tool": "Grok",
@@ -74,7 +74,7 @@
       "plan": "Premium",
       "window": "week",
       "source": "live",
-      "used_pct": 16.8,
+      "used_pct": 17.4,
       "resets_at": "2026-12-30T16:40:33Z"
     },
     {
@@ -109,8 +109,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 1960,
-      "codex_movie": 1320,
+      "codex_image": 1974,
+      "codex_movie": 1344,
       "muse_image": 404,
       "muse_movie": 231
     },
@@ -313,10 +313,10 @@
       {
         "day": "2026-12-27",
         "tool": "codex",
-        "n": 114
+        "n": 152
       }
     ],
-    "library_indexed": 11322
+    "library_indexed": 11360
   },
   "pr_reviews": [
     {
