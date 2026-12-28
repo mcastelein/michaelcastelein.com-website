@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:34:25+00:00",
+  "generated_at": "2026-12-28T22:34:24+00:00",
   "tools": [
     {
       "tool": "Claude",
@@ -7,7 +7,7 @@
       "source": "live",
       "id": "claude-week",
       "window": "week",
-      "used_pct": 4.0,
+      "used_pct": 5.0,
       "resets_at": "2027-01-02T00:00:00+00:00"
     },
     {
@@ -16,8 +16,8 @@
       "source": "live",
       "id": "claude-5h",
       "window": "5 hours",
-      "used_pct": 3.0,
-      "resets_at": "2026-12-28T22:00:00+00:00"
+      "used_pct": 5.0,
+      "resets_at": "2026-12-29T03:00:00+00:00"
     },
     {
       "tool": "Codex + ChatGPT",
@@ -25,9 +25,9 @@
       "source": "live",
       "id": "codex-week",
       "window": "week",
-      "used_pct": 8.0,
+      "used_pct": 10.0,
       "resets_at": "2027-01-04T00:48:55+00:00",
-      "as_of": "2026-12-28T17:00:35+00:00",
+      "as_of": "2026-12-28T21:31:00+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
@@ -36,18 +36,28 @@
       "source": "live",
       "id": "codex-5h",
       "window": "5 hours",
-      "used_pct": 1.0,
-      "resets_at": "2026-12-28T22:00:12+00:00",
-      "as_of": "2026-12-28T17:00:35+00:00",
+      "used_pct": 0.0,
+      "resets_at": "2026-12-29T03:00:12+00:00",
+      "as_of": "2026-12-28T21:31:00+00:00",
       "note": "Last seen in a Codex session log. Updates when you next use Codex."
     },
     {
       "tool": "Muse (Meta)",
       "id": "muse-week",
-      "plan": "",
+      "plan": "Everyday Usage",
       "source": "live",
       "window": "week",
-      "note": "No usage reported yet this window. Shows after the first Muse prompt."
+      "used_pct": 13.0,
+      "resets_at": "2027-01-04T00:00:00+00:00"
+    },
+    {
+      "tool": "Muse (Meta)",
+      "id": "muse-5h",
+      "plan": "Everyday Usage",
+      "source": "live",
+      "window": "5 hours",
+      "used_pct": 3.0,
+      "resets_at": "2026-12-29T02:18:30+00:00"
     },
     {
       "tool": "Antigravity (Google)",
@@ -56,7 +66,7 @@
       "id": "antigravity-gemini-weekly",
       "window": "week",
       "used_pct": 0,
-      "resets_at": "2027-01-04T19:34:32Z"
+      "resets_at": "2027-01-04T22:34:33Z"
     },
     {
       "tool": "Grok",
@@ -64,7 +74,7 @@
       "plan": "Premium",
       "window": "week",
       "source": "live",
-      "used_pct": 30.1,
+      "used_pct": 30.4,
       "resets_at": "2026-12-30T16:40:33Z"
     },
     {
@@ -99,8 +109,8 @@
   "indexing": {
     "library": "michael",
     "by_tool": {
-      "codex_image": 2137,
-      "codex_movie": 1430,
+      "codex_image": 2167,
+      "codex_movie": 1438,
       "muse_image": 410,
       "muse_movie": 235
     },
@@ -308,7 +318,7 @@
       {
         "day": "2026-12-28",
         "tool": "codex",
-        "n": 135
+        "n": 173
       },
       {
         "day": "2026-12-28",
@@ -316,7 +326,7 @@
         "n": 10
       }
     ],
-    "library_indexed": 11625
+    "library_indexed": 11663
   },
   "pr_reviews": [
     {
